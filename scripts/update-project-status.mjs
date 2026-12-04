@@ -13,9 +13,21 @@ const statusLabels = {
   merged: ["MERGED", "landed upstream"],
   review: ["IN REVIEW", "awaiting maintainer review"],
 };
+const summaryMarkers = {
+  start: "<!-- contribution-summary:start -->",
+  end: "<!-- contribution-summary:end -->",
+};
+const logRowsMarkers = {
+  start: "<!-- contribution-log:rows:start -->",
+  end: "<!-- contribution-log:rows:end -->",
+};
 
 function repositoryKey(pull) {
   return `${pull.owner}/${pull.repo}#${pull.number}`;
+}
+
+function repoSlug(entry) {
+  return `${entry.owner}/${entry.repo}`;
 }
 
 function pullFromManualEntry(key, details = {}) {
@@ -74,13 +86,19 @@ export function buildContributionEntries(pulls, metadata = {}) {
   return sortContributions(
     [...pulls, ...manualPulls]
       .filter((pull) => !excluded.has(repositoryKey(pull)))
-    .map((pull) => {
-      const details = metadata.entries?.[repositoryKey(pull)] ?? {};
-      const htmlUrl = pull.html_url ?? `https://github.com/${pull.owner}/${pull.repo}/pull/${pull.number}`;
+      .map((pull) => {
+        const key = repositoryKey(pull);
+        const details = metadata.entries?.[key] ?? {};
+        const repoMeta = metadata.repositories?.[`${pull.owner}/${pull.repo}`] ?? {};
+        const htmlUrl = pull.html_url ?? `https://github.com/${pull.owner}/${pull.repo}/pull/${pull.number}`;
+        const escapedTitle = escapeHtml(pull.title ?? key);
 
         return {
           ...pull,
-          description: details.description ?? escapeHtml(pull.title),
+          description: details.description ?? escapedTitle,
+          summary: details.summary ?? details.description ?? escapedTitle,
+          highlight: Boolean(details.highlight),
+          displayName: repoMeta.displayName ?? pull.repo,
           html_url: htmlUrl,
           repositoryName: details.repositoryName ?? `${pull.owner}/${pull.repo}`,
           status: statusForPull(pull),
@@ -124,6 +142,132 @@ export function renderContributionRows(entries) {
   }
 
   return output.join("\n");
+}
+
+function selectHighlightPulls(pulls, limit = 3) {
+  if (pulls.length <= 1) return pulls;
+
+  const highlighted = pulls.filter((pull) => pull.highlight);
+  const newest = pulls[0];
+  const selected = [];
+  const seen = new Set();
+
+  const pushUnique = (pull) => {
+    if (!pull || seen.has(pull.number) || selected.length >= limit) return;
+    seen.add(pull.number);
+    selected.push(pull);
+  };
+
+  // Always surface the newest merged PR first so fresh landings appear with zero manual edits.
+  pushUnique(newest);
+  for (const pull of highlighted) pushUnique(pull);
+  for (const pull of pulls) pushUnique(pull);
+
+  return selected;
+}
+
+function formatSummaryClause(entry) {
+  const text = (entry.summary ?? entry.description ?? escapeHtml(entry.title ?? `#${entry.number}`)).replace(/[.。]\s*$/, "");
+  return `${text} (<a href="${entry.html_url}">#${entry.number}</a>)`;
+}
+
+export function groupMergedByRepository(entries, metadata = {}) {
+  const groups = new Map();
+
+  for (const entry of entries) {
+    if (entry.status !== "merged") continue;
+    const slug = repoSlug(entry);
+    if (!groups.has(slug)) {
+      const repoMeta = metadata.repositories?.[slug] ?? {};
+      groups.set(slug, {
+        owner: entry.owner,
+        repo: entry.repo,
+        slug,
+        displayName: entry.displayName ?? repoMeta.displayName ?? entry.repo,
+        url: `https://github.com/${entry.owner}/${entry.repo}`,
+        pulls: [],
+      });
+    }
+    groups.get(slug).pulls.push(entry);
+  }
+
+  return [...groups.values()]
+    .map((group) => ({
+      ...group,
+      pulls: [...group.pulls].sort((a, b) => Number(b.number) - Number(a.number)),
+    }))
+    .sort((a, b) => {
+      const countDiff = b.pulls.length - a.pulls.length;
+      if (countDiff !== 0) return countDiff;
+      return repositorySortKey(a.slug).localeCompare(repositorySortKey(b.slug));
+    });
+}
+
+function pluralize(count, singular, plural = `${singular}s`) {
+  return count === 1 ? singular : plural;
+}
+
+export function renderContributionSummary(entries, metadata = {}) {
+  const mergedEntries = entries.filter((entry) => entry.status === "merged");
+  const reviewEntries = entries.filter((entry) => entry.status === "review");
+  const groups = groupMergedByRepository(mergedEntries, metadata);
+
+  const mergedBadgeMsg = `${mergedEntries.length} across ${groups.length} OSS ${pluralize(groups.length, "repo")}`;
+  const reviewBadgeMsg = `${reviewEntries.length} ${pluralize(reviewEntries.length, "PR")}`;
+
+  const badges = [
+    `<img src="https://img.shields.io/badge/merged-${encodeURIComponent(mergedBadgeMsg)}-1D7A68?style=flat-square" alt="${mergedEntries.length} merged across ${groups.length} OSS ${pluralize(groups.length, "repo")}" />`,
+  ];
+  if (reviewEntries.length > 0) {
+    badges.push(
+      `<img src="https://img.shields.io/badge/in%20review-${encodeURIComponent(reviewBadgeMsg)}-b8862b?style=flat-square" alt="${reviewEntries.length} in review" />`,
+    );
+  }
+
+  const rows = groups.map((group) => {
+    const highlights = selectHighlightPulls(group.pulls, 3).map(formatSummaryClause).join(" · ");
+    const allLinks =
+      group.pulls.length > 1
+        ? `<br><sub>All ${group.pulls.length} merged PRs: ${group.pulls
+            .map((pull) => `<a href="${pull.html_url}">#${pull.number}</a>`)
+            .join(" · ")}</sub>`
+        : "";
+
+    return [
+      "  <tr>",
+      `    <td valign="top"><a href="${group.url}"><strong>${escapeHtml(group.displayName)}</strong></a><br><sub>${escapeHtml(group.slug)}</sub></td>`,
+      `    <td align="center" valign="top"><strong>${group.pulls.length}</strong></td>`,
+      `    <td valign="top">${highlights}${allLinks}</td>`,
+      "  </tr>",
+    ].join("\n");
+  });
+
+  return [
+    "<p>",
+    ...badges.map((badge) => `  ${badge}`),
+    "</p>",
+    "",
+    '<table width="100%">',
+    "  <tr>",
+    '    <th width="200" align="left">Project</th>',
+    '    <th width="80" align="center">Merged</th>',
+    '    <th align="left">Merged work &amp; PRs</th>',
+    "  </tr>",
+    ...rows,
+    "</table>",
+  ].join("\n");
+}
+
+function replaceManagedBlock(content, { start: startToken, end: endToken }, body, { label, trailingIndent = "" }) {
+  const start = content.indexOf(startToken);
+  const end = content.indexOf(endToken);
+
+  if (start < 0 || end <= start) {
+    throw new Error(`${label} markers are missing or out of order`);
+  }
+
+  const contentStart = start + startToken.length;
+  return content.slice(0, contentStart) + `\n${body}\n${trailingIndent}` + content.slice(end);
 }
 
 async function githubJson(fetchImpl, url, headers) {
@@ -201,15 +345,18 @@ export async function syncReadme({
   const [readme, metadata] = await Promise.all([fs.readFile(readmePath, "utf8"), readMetadata(metadataPath)]);
   const pulls = await fetchAuthoredPulls({ token, login, fetchImpl });
   const entries = buildContributionEntries(pulls, metadata);
-  const startToken = "<!-- contribution-log:rows:start -->";
-  const endToken = "<!-- contribution-log:rows:end -->";
-  const start = readme.indexOf(startToken);
-  const end = readme.indexOf(endToken);
 
-  if (start < 0 || end <= start) throw new Error("Contribution log markers are missing or out of order");
+  let output = readme;
+  if (output.includes(summaryMarkers.start) || output.includes(summaryMarkers.end)) {
+    output = replaceManagedBlock(output, summaryMarkers, renderContributionSummary(entries, metadata), {
+      label: "Contribution summary",
+    });
+  }
+  output = replaceManagedBlock(output, logRowsMarkers, renderContributionRows(entries), {
+    label: "Contribution log",
+    trailingIndent: "  ",
+  });
 
-  const contentStart = start + startToken.length;
-  const output = readme.slice(0, contentStart) + `\n${renderContributionRows(entries)}\n  ` + readme.slice(end);
   if (output !== readme) await fs.writeFile(readmePath, output);
 
   return { changed: output !== readme, count: entries.length, entries };

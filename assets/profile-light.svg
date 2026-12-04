@@ -1,27 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="240" viewBox="0 0 1120 240" role="img" aria-labelledby="title desc">
-  <title id="title">tsumon — AI engineering and local-first software</title>
-  <desc id="desc">A warm light banner with teal lines and a small orange fox.</desc>
-  <rect width="1120" height="240" rx="16" fill="#F3F1EA"/>
-  <path d="M56 50H110" stroke="#147D6B" stroke-width="5"/>
-  <text x="56" y="131" fill="#242D2A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-3">tsumon</text>
-  <text x="59" y="181" fill="#596C63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27">AI engineering · local-first software</text>
-  <path d="M740 50V190M740 120H858M1020 120H1064" fill="none" stroke="#D4DED6" stroke-width="2"/>
-  <circle cx="740" cy="50" r="5" fill="#147D6B"/>
-  <circle cx="740" cy="190" r="5" fill="#147D6B"/>
-  <circle cx="1064" cy="120" r="5" fill="#147D6B"/>
-  <g transform="translate(856 40) scale(2)">
-    <circle cx="40" cy="40" r="40" fill="#E0E9DE"/>
-    <path d="M16 34L12 8L34 24Z M64 34L68 8L46 24Z" fill="#E07A3D"/>
-    <path d="M18 32L16 14L32 24Z M62 32L64 14L48 24Z" fill="#F3C6B0"/>
-    <ellipse cx="40" cy="46" rx="24" ry="22" fill="#E07A3D"/>
-    <ellipse cx="24" cy="52" rx="9" ry="8" fill="#F5E6C8"/>
-    <ellipse cx="56" cy="52" rx="9" ry="8" fill="#F5E6C8"/>
-    <ellipse cx="40" cy="57" rx="8" ry="6.5" fill="#F5E6C8"/>
-    <ellipse cx="40" cy="55" rx="3" ry="2.2" fill="#2A2A36"/>
-    <circle cx="31" cy="44" r="3.6" fill="#2A2A36"/>
-    <circle cx="49" cy="44" r="3.6" fill="#2A2A36"/>
-    <circle cx="32" cy="43" r="1.1" fill="#F5F5F3"/>
-    <circle cx="50" cy="43" r="1.1" fill="#F5F5F3"/>
-    <circle cx="40" cy="68" r="3.2" fill="#147D6B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+  <title id="title">tsumon — AI Systems, Hybrid Retrieval &amp; Local-First Software</title>
+  <desc id="desc">Warm ivory engineering notebook banner with subtle dot grid, deep teal architectural connector nodes, and a geometric orange fox emblem.</desc>
+  <defs>
+    <pattern id="dot-grid-light" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#DCD8CE"/>
+    </pattern>
+    <radialGradient id="emblem-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1D7A68" stop-opacity="0.11"/>
+      <stop offset="65%" stop-color="#1D7A68" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FAF8F4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="100%" stop-color="#F6F3EC"/>
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect width="1120" height="260" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base canvas -->
+    <rect width="1120" height="260" rx="16" fill="url(#bg-grad-light)"/>
+    <!-- Blueprint dot matrix -->
+    <rect x="16" y="16" width="1088" height="228" fill="url(#dot-grid-light)" opacity="0.72"/>
+    <!-- Subtle ambient aura behind fox emblem -->
+    <circle cx="928" cy="130" r="136" fill="url(#emblem-glow-light)"/>
+  </g>
+
+  <!-- Crisp hairline border -->
+  <rect x="0.75" y="0.75" width="1118.5" height="258.5" rx="15.5" fill="none" stroke="#E0DDD4" stroke-width="1.5"/>
+
+  <!-- Subtle editorial corner hairlines -->
+  <path d="M22 32V22H32 M1088 22H1098V32 M22 228V238H32 M1088 238H1098V228" fill="none" stroke="#CFD6D0" stroke-width="1.25" stroke-linecap="square"/>
+
+  <!-- Left column: Editorial typography -->
+  <path d="M56 42H112" stroke="#1D7A68" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="122" cy="42" r="2.2" fill="#E07A3D"/>
+
+  <text x="56" y="109" fill="#1C2422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4">tsumon</text>
+  <text x="58" y="147" fill="#465952" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="500" letter-spacing="-0.2">AI Systems · Hybrid Retrieval · Local-First Software</text>
+  <text x="58" y="179" fill="#687A73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="400">Build useful systems. Leave clean diffs. · 写一些能跑、可验证的东西。</text>
+
+  <!-- Three refined status pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+    <rect x="56" y="201" width="132" height="28" rx="14" fill="#EEF4F1" stroke="#CADAD3" stroke-width="1"/>
+    <circle cx="71" cy="215" r="3" fill="#1D7A68"/>
+    <text x="82" y="219.5" fill="#233732">Agents &amp; MCP</text>
+
+    <rect x="198" y="201" width="116" height="28" rx="14" fill="#EEF4F1" stroke="#CADAD3" stroke-width="1"/>
+    <circle cx="213" cy="215" r="3" fill="#1D7A68"/>
+    <text x="224" y="219.5" fill="#233732">Hybrid RAG</text>
+
+    <rect x="324" y="201" width="156" height="28" rx="14" fill="#F9EFE7" stroke="#E5CEBC" stroke-width="1"/>
+    <circle cx="339" cy="215" r="3" fill="#E07A3D"/>
+    <text x="350" y="219.5" fill="#4C3020">20+ Upstream PRs</text>
+  </g>
+
+  <!-- Architectural connector rails & precision nodes -->
+  <g fill="none" stroke="#C5D5CE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M752 46V214"/>
+    <path d="M752 130H842"/>
+    <path d="M752 76H794L818 96"/>
+    <path d="M752 184H794L818 164"/>
+    <path d="M1014 130H1070"/>
+  </g>
+  <!-- Connector node endpoints -->
+  <g>
+    <circle cx="752" cy="46" r="5" fill="#FAF8F4" stroke="#1D7A68" stroke-width="2"/>
+    <circle cx="752" cy="130" r="4" fill="#1D7A68"/>
+    <circle cx="752" cy="214" r="5" fill="#FAF8F4" stroke="#1D7A68" stroke-width="2"/>
+    <circle cx="818" cy="96" r="2.6" fill="#1D7A68" opacity="0.75"/>
+    <circle cx="818" cy="164" r="2.6" fill="#1D7A68" opacity="0.75"/>
+    <circle cx="1070" cy="130" r="5" fill="#FAF8F4" stroke="#1D7A68" stroke-width="2"/>
+    <circle cx="1070" cy="130" r="2" fill="#1D7A68"/>
+  </g>
+
+  <!-- Ringed geometric emblem -->
+  <g>
+    <circle cx="928" cy="130" r="86" fill="none" stroke="#C6D6CF" stroke-width="1.25" stroke-dasharray="4 6"/>
+    <circle cx="928" cy="130" r="72" fill="#E8F0EC" stroke="#B7CEC4" stroke-width="1.75"/>
+    <circle cx="928" cy="130" r="65" fill="none" stroke="#D3E2DB" stroke-width="1"/>
+    <!-- Cardinal drafting ticks -->
+    <path d="M928 40V48 M928 212V220 M838 130H846 M1010 130H1018" stroke="#1D7A68" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Upgraded geometric orange fox mascot -->
+  <g transform="translate(868 70) scale(1.2)">
+    <!-- Ears -->
+    <polygon points="24,44 18,14 42,30" fill="#E07A3D"/>
+    <polygon points="76,44 82,14 58,30" fill="#E07A3D"/>
+    <polygon points="26,40 23,21 38,31" fill="#F3C6B0"/>
+    <polygon points="74,40 77,21 62,31" fill="#F3C6B0"/>
+    <!-- Faceted fox head -->
+    <polygon points="22,46 34,29 50,26 66,29 78,46 74,62 50,76 26,62" fill="#E07A3D"/>
+    <!-- Subtle sunlit crown facet -->
+    <polygon points="50,26 66,29 78,46 50,55" fill="#F09458" opacity="0.32"/>
+    <!-- Sculpted cream cheeks & muzzle -->
+    <polygon points="22,46 38,56 50,76 26,62" fill="#F7EAD4"/>
+    <polygon points="78,46 62,56 50,76 74,62" fill="#F7EAD4"/>
+    <polygon points="42,56 50,51.5 58,56 50,75" fill="#FCF4E6"/>
+    <!-- Eyes & crisp catchlights -->
+    <circle cx="37" cy="48.5" r="3.7" fill="#232B29"/>
+    <circle cx="63" cy="48.5" r="3.7" fill="#232B29"/>
+    <circle cx="38.2" cy="47.2" r="1.2" fill="#FFFFFF"/>
+    <circle cx="64.2" cy="47.2" r="1.2" fill="#FFFFFF"/>
+    <!-- Nose -->
+    <polygon points="45.6,63 54.4,63 50,68.2" fill="#232B29"/>
+    <!-- Signature deep teal collar gem -->
+    <polygon points="50,79 54.4,83.4 50,87.8 45.6,83.4" fill="#1D7A68"/>
   </g>
 </svg>

@@ -1,43 +1,32 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <img src="./assets/profile-light.svg" width="100%" alt="tsumon — AI engineering and local-first software" />
+  <img src="./assets/profile-light.svg" width="100%" alt="tsumon — AI Systems, Hybrid Retrieval & Local-First Software" />
 </picture>
 
 <p align="center">
-  <strong>Build useful systems. Leave clean diffs.</strong><br />
-  写一些能跑的东西。
-</p>
-
-<p align="center">
   <a href="#selected-work">Projects</a> ·
-  <a href="https://tsumon.github.io/code-atlas-skill/">Code Atlas Demo ↗</a> ·
-  <a href="https://tsumon.github.io/understanding-lab/">Understanding Lab ↗</a> ·
+  <a href="#track-b--interactive-learning-skills--native-tools">Live Demos</a> ·
   <a href="#upstream-contributions">Contributions</a> ·
-  <a href="https://tsumon.github.io">Illustrated LLM guide ↗</a>
+  <a href="https://tsumon.github.io">看得见的大模型 ↗</a>
 </p>
 
-I build agent workflows, retrieval tools, and local-first apps. I care about what happens after the demo: explicit controls, reproducible experiments, and changes that can be reviewed.
+I build agent runtimes, hybrid retrieval systems, and local-first software. I care about what happens after the demo: explicit approval gates, deterministic evals, and changes that can be cleanly reviewed.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
+  <img src="./assets/pillars-light.svg" width="100%" alt="Three Engineering Pillars: Agent Runtimes & Plugins, Hybrid Retrieval & OSS RAG, Interactive Guides & Native Tools" />
+</picture>
 
 ## Selected work
+
+### Track A · AI Systems, Agents & Retrieval
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tsumon/code-atlas-skill">Code Atlas Skill</a></h3>
-      <p>Agent Skill (<code>SKILL.md</code>) that turns any codebase into a zero-dependency, single-file interactive source-code &amp; architecture atlas with grounded file/line checks.</p>
-      <p><sub>Agent Skill · SVG Atlas · Python<br />Multi-file chains · Port spreading · SVG/Markdown export<br /><a href="https://tsumon.github.io/code-atlas-skill/">Live WeKnora Demo ↗</a> · <a href="https://github.com/tsumon/code-atlas-skill">Repository ↗</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tsumon/understanding-lab">Understanding Lab</a></h3>
-      <p>A 12-chapter bilingual AI &amp; ML course. Make predictions, run deterministic experiments, and keep learning progress locally in your browser.</p>
-      <p><sub>TypeScript · React · bilingual · local-first<br />Zero login · no API key · works offline<br /><a href="https://tsumon.github.io/understanding-lab/">Open Live Course ↗</a> · <a href="https://github.com/tsumon/understanding-lab/releases/tag/v0.2.0">Offline v0.2.0 ↗</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/tsumon/foundry">Foundry</a></h3>
-      <p>A local-first software delivery workbench. Approve a plan, verify in an isolated sandbox, and export reviewable patches and reports.</p>
-      <p><sub>Go · React · SQLite<br />v0.4.0 · macOS Apple Silicon · Windows x64<br /><a href="https://github.com/tsumon/foundry/releases/tag/v0.4.0">Downloads (v0.4.0) ↗</a> · <a href="https://github.com/tsumon/foundry/blob/main/docs/public/desktop-guide.md">Desktop guide ↗</a></sub></p>
+      <p>Local-first software delivery workbench. Approve a plan, verify in an isolated sandbox, and export reviewable patches and reports.</p>
+      <p><sub>Go · React · SQLite · 524 tests<br />v0.4.0 · macOS Apple Silicon · Windows x64<br /><a href="https://github.com/tsumon/foundry/releases/tag/v0.4.0">Downloads (v0.4.0) ↗</a> · <a href="https://github.com/tsumon/foundry/blob/main/docs/public/desktop-guide.md">Desktop guide ↗</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tsumon/tenant-rag">tenant-rag</a></h3>
@@ -47,35 +36,104 @@ I build agent workflows, retrieval tools, and local-first apps. I care about wha
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tsumon/skill-mcp">skill-mcp</a></h3>
-      <p>A local stdio MCP server that picks at most 3 <code>SKILL.md</code> skills within a token budget and enforces a host contract.</p>
-      <p><sub>TypeScript · MCP · local stdio<br />Hard cap of 3 skills · keeps agent context small<br /><a href="https://github.com/tsumon/skill-mcp/releases/tag/v0.2.0">v0.2.0 release ↗</a></sub></p>
+      <h3><a href="https://github.com/tsumon/agentloop">agentloop</a></h3>
+      <p>Hand-crafted ReAct agent runtime with pluggable LLM backends, explicit tool approval gates, ledger-backed evals, and an SSE web UI — runs end-to-end with zero API key.</p>
+      <p><sub>Python · FastAPI · SSE · MIT<br />v0.1.0 · 289 tests · 14/14 mock evals<br /><a href="https://github.com/tsumon/agentloop/releases/tag/v0.1.0">v0.1.0 release ↗</a> · <a href="https://github.com/tsumon/agentloop/blob/main/README.zh-CN.md">简体中文 ↗</a></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tsumon/reminder-app-ios">Reminder · 循环提醒</a></h3>
-      <p>Recurring reminders with escalating alerts that only advance to the next cycle after explicit confirmation.</p>
-      <p><sub>SwiftUI · Kotlin / Jetpack Compose · local storage<br /><a href="https://github.com/tsumon/reminder-app-ios">iOS source ↗</a> · <a href="https://github.com/tsumon/reminder-app-android">Android source ↗</a></sub></p>
+      <h3><a href="https://github.com/tsumon/shortdrama-storyboard-plugin">Short-Drama Storyboard Plugin</a></h3>
+      <p>Storyboard management plugin with an agent tool suite, dual-surface workbench panel, approval-gated deletion, and hot-upgrade support.</p>
+      <p><sub>TypeScript · React · Agent Tools · Apache-2.0<br />v0.2.0 · approval-gated mutations · hot-upgrade lifecycle<br /><a href="https://github.com/tsumon/shortdrama-storyboard-plugin/releases/tag/v0.2.0">v0.2.0 release ↗</a> · <a href="https://github.com/tsumon/shortdrama-storyboard-plugin">Repository ↗</a></sub></p>
     </td>
   </tr>
 </table>
 
-### Smaller tools, deeper notes
+### Track B · Interactive Learning, Skills & Native Tools
 
-- **[Suite](https://github.com/tsumon/suite)** / **[StreamDock](https://github.com/tsumon/StreamDock)** — a Windows tray utility and an Emby reverse-proxy panel.
-- **[看得见的大模型](https://tsumon.github.io)** — an illustrated, hands-on guide to LLMs, written in Chinese.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tsumon/understanding-lab">Understanding Lab</a></h3>
+      <p>A 12-chapter bilingual AI &amp; ML course. Make predictions, run deterministic experiments, and keep learning progress locally in your browser.</p>
+      <p><sub>TypeScript · React · bilingual · local-first<br />Zero login · no API key · works offline<br /><a href="https://tsumon.github.io/understanding-lab/">Open Live Course ↗</a> · <a href="https://github.com/tsumon/understanding-lab/releases/tag/v0.2.0">Offline v0.2.0 ↗</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tsumon/code-atlas-skill">Code Atlas Skill</a></h3>
+      <p>Agent Skill (<code>SKILL.md</code>) that turns any codebase into a zero-dependency, single-file interactive source-code &amp; architecture atlas with grounded file/line checks.</p>
+      <p><sub>Agent Skill · SVG Atlas · Python<br />v1.0.0 · multi-file chains · port spreading · SVG/Markdown export<br /><a href="https://tsumon.github.io/code-atlas-skill/">Live WeKnora Demo ↗</a> · <a href="https://github.com/tsumon/code-atlas-skill/releases/tag/v1.0.0">v1.0.0 release ↗</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://tsumon.github.io">看得见的大模型</a></h3>
+      <p>Interactive, illustrated guide to how LLMs work — from tokenization and attention to reasoning and agents — with engineering, math, and ink-wash editions.</p>
+      <p><sub>HTML · SVG / Canvas · zero runtime deps<br />Offline-ready · interactive visualizations · Chinese<br /><a href="https://tsumon.github.io">Read Online ↗</a> · <a href="https://github.com/tsumon/tsumon.github.io">Source ↗</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Toolbelt</h3>
+      <p>
+        <a href="https://github.com/tsumon/skill-mcp"><strong>skill-mcp</strong></a> <sub>v0.2.0</sub> — local stdio MCP server capping active <code>SKILL.md</code> skills within a token budget.<br />
+        <a href="https://github.com/tsumon/suite"><strong>Suite</strong></a> <sub>v0.3.0</sub> — Rust native Windows tray utility (screenshot, net speed, theme toggle).<br />
+        <a href="https://github.com/tsumon/reminder-app-ios"><strong>Reminder · 循环提醒</strong></a> <sub>v2.11.1</sub> — escalating recurring reminders (<a href="https://github.com/tsumon/reminder-app-ios">iOS ↗</a> · <a href="https://github.com/tsumon/reminder-app-android">Android ↗</a>).<br />
+        <a href="https://github.com/tsumon/StreamDock"><strong>StreamDock</strong></a> <sub>v1.5.0</sub> — single-binary Go Emby reverse-proxy panel.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Upstream contributions
 
-Projects where my contributions have been merged upstream, with merged PRs linked for each project. The full history is preserved below.
+External open-source pull requests, automatically aggregated and synced daily from GitHub. Open PRs remain clearly separated in the collapsible log below.
 
-| Project | Merged work |
-| :--- | :--- |
-| **[WeKnora](https://github.com/Tencent/WeKnora)** | Preserve native OpenRouter reasoning settings when legacy defaults are present. [#3807](https://github.com/Tencent/WeKnora/pull/3807) |
-| **[CowAgent](https://github.com/zhayujie/CowAgent)** | MCP and skill configuration in web / desktop consoles [#3155](https://github.com/zhayujie/CowAgent/pull/3155); optional Agent Mail Docker Compose profile [#3236](https://github.com/zhayujie/CowAgent/pull/3236). |
-| **[MaxKB](https://github.com/1Panel-dev/MaxKB)** | Skip degraded tool records for workflow tools. [#7182](https://github.com/1Panel-dev/MaxKB/pull/7182) |
-| **[OpenHands](https://github.com/OpenHands/OpenHands)** | Align the README's Node.js requirement with the package configuration. [#17410](https://github.com/OpenHands/OpenHands/pull/17410) |
-| **[Open WebUI](https://github.com/open-webui/open-webui)** | Improve Simplified Chinese translations. [#30043](https://github.com/open-webui/open-webui/pull/30043) |
-| **[p5.js](https://github.com/processing/p5.js)** | Parse p5.strands callback parameters and bodies from the AST. [#9188](https://github.com/processing/p5.js/pull/9188) |
+<!-- contribution-summary:start -->
+<p>
+  <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
+  <img src="https://img.shields.io/badge/in%20review-11%20PRs-b8862b?style=flat-square" alt="11 in review" />
+</p>
+
+<table width="100%">
+  <tr>
+    <th width="200" align="left">Project</th>
+    <th width="80" align="center">Merged</th>
+    <th align="left">Merged work &amp; PRs</th>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/Tencent/WeKnora"><strong>WeKnora</strong></a><br><sub>Tencent/WeKnora</sub></td>
+    <td align="center" valign="top"><strong>8</strong></td>
+    <td valign="top">Import newly selected GitLab paths during incremental sync (<a href="https://github.com/Tencent/WeKnora/pull/5718">#5718</a>) · Survive batch wiki ingest slug races via get-or-create (<a href="https://github.com/Tencent/WeKnora/pull/5660">#5660</a>) · Preserve OpenRouter native reasoning settings over legacy defaults (<a href="https://github.com/Tencent/WeKnora/pull/3807">#3807</a>)<br><sub>All 8 merged PRs: <a href="https://github.com/Tencent/WeKnora/pull/5718">#5718</a> · <a href="https://github.com/Tencent/WeKnora/pull/5660">#5660</a> · <a href="https://github.com/Tencent/WeKnora/pull/5621">#5621</a> · <a href="https://github.com/Tencent/WeKnora/pull/4621">#4621</a> · <a href="https://github.com/Tencent/WeKnora/pull/4292">#4292</a> · <a href="https://github.com/Tencent/WeKnora/pull/4196">#4196</a> · <a href="https://github.com/Tencent/WeKnora/pull/3807">#3807</a> · <a href="https://github.com/Tencent/WeKnora/pull/3618">#3618</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/zhayujie/CowAgent"><strong>CowAgent</strong></a><br><sub>zhayujie/CowAgent</sub></td>
+    <td align="center" valign="top"><strong>7</strong></td>
+    <td valign="top">Preserve tool-call breadcrumbs through context compaction (<a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a>) · Optional Agent Mail Docker Compose profile (<a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a>) · MCP &amp; skill configuration in web / desktop consoles (<a href="https://github.com/zhayujie/CowAgent/pull/3155">#3155</a>)<br><sub>All 7 merged PRs: <a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3190">#3190</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3162">#3162</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3161">#3161</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3155">#3155</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3154">#3154</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/1Panel-dev/MaxKB"><strong>MaxKB</strong></a><br><sub>1Panel-dev/MaxKB</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">Skip degraded tool records for workflow tools (<a href="https://github.com/1Panel-dev/MaxKB/pull/7182">#7182</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/infiniflow/ragflow"><strong>RAGFlow</strong></a><br><sub>infiniflow/ragflow</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">Pass HNSW search breadth (ef) to Infinity MatchDense so dense recall is not capped at topN (<a href="https://github.com/infiniflow/ragflow/pull/22215">#22215</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/OpenHands/OpenHands"><strong>OpenHands</strong></a><br><sub>OpenHands/OpenHands</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">Align README Node.js version requirement with engines.node (<a href="https://github.com/OpenHands/OpenHands/pull/17410">#17410</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/open-webui/open-webui"><strong>Open WebUI</strong></a><br><sub>open-webui/open-webui</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">Improve Simplified Chinese i18n translations (<a href="https://github.com/open-webui/open-webui/pull/30043">#30043</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/processing/p5.js"><strong>p5.js</strong></a><br><sub>processing/p5.js</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">Parse p5.strands callback parameters and bodies from the AST (<a href="https://github.com/processing/p5.js/pull/9188">#9188</a>)</td>
+  </tr>
+</table>
+<!-- contribution-summary:end -->
 
 <details>
 <summary><strong>Full contribution log</strong> · merged &amp; in review · updated daily</summary>
@@ -94,17 +152,17 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
   </tr>
   <tr>
         <td><a href="https://github.com/1Panel-dev/MaxKB"><span>1Panel-dev/</span><br><strong>MaxKB</strong></a></td>
-        <td>fix: skip degraded tool record for workflow tools (#7053)</td>
+        <td>工作流工具跳过降级工具记录，避免异常工具污染执行链路（修 <a href="https://github.com/1Panel-dev/MaxKB/issues/7053">#7053</a>）。</td>
         <td><a href="https://github.com/1Panel-dev/MaxKB/pull/7182"><img src="https://img.shields.io/badge/merged-7182-2ea44f?style=flat-square" alt="merged 7182"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
-        <td>fix(engine): pass ef to Infinity MatchDense so HNSW recall is not capped at topN</td>
+        <td>向 Infinity MatchDense 透传 HNSW 搜索宽度 <code>ef</code>，避免稠密检索召回受限于 <code>topN</code>。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/22215"><img src="https://img.shields.io/badge/merged-22215-2ea44f?style=flat-square" alt="merged 22215"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/OpenHands/OpenHands"><span>OpenHands/</span><br><strong>OpenHands</strong></a></td>
-        <td>README Node.js 版本与 engines.node 对齐。</td>
+        <td>README Node.js 版本要求与 <code>engines.node</code> 对齐。</td>
         <td><a href="https://github.com/OpenHands/OpenHands/pull/17410"><img src="https://img.shields.io/badge/merged-17410-2ea44f?style=flat-square" alt="merged 17410"/></a></td>
       </tr>
   <tr>
@@ -114,7 +172,7 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/processing/p5.js"><span>processing/</span><br><strong>p5.js</strong></a></td>
-        <td>修复 p5.strands 单参数箭头函数解析，解决 <a href="https://github.com/processing/p5.js/issues/9180">#9180</a>。</td>
+        <td>从 AST 解析 p5.strands 回调参数与函数体，修复单参数箭头函数（修 <a href="https://github.com/processing/p5.js/issues/9180">#9180</a>）。</td>
         <td><a href="https://github.com/processing/p5.js/pull/9188"><img src="https://img.shields.io/badge/merged-9188-2ea44f?style=flat-square" alt="merged 9188"/></a></td>
       </tr>
   <tr>
@@ -129,32 +187,32 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(skills): explain unfederated skills.sh imports</td>
+        <td>导入非联合 skills.sh 技能时补充明确错误提示，避免静默失败。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/4196"><img src="https://img.shields.io/badge/merged-4196-2ea44f?style=flat-square" alt="merged 4196"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(kb-delete): give wiki cleanup its own longer timeout budget</td>
+        <td>知识库删除时为 Wiki 清理分配独立长超时预算，避免误超时中断。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/4292"><img src="https://img.shields.io/badge/merged-4292-2ea44f?style=flat-square" alt="merged 4292"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(knowledge): add missing POST /knowledge-bases/:id/rebuild-index route</td>
+        <td>补齐缺失的 <code>POST /knowledge-bases/:id/rebuild-index</code> 路由。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/4621"><img src="https://img.shields.io/badge/merged-4621-2ea44f?style=flat-square" alt="merged 4621"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(sourceloc): keep one displaced unit from orphaning later source locators</td>
+        <td>修复单个位移单元导致后续 source locator 全部失配的问题。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/5621"><img src="https://img.shields.io/badge/merged-5621-2ea44f?style=flat-square" alt="merged 5621"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(wiki): get-or-create wiki pages in batch ingest to survive slug races</td>
+        <td>批量写入 Wiki 时改为 get-or-create，避免并发 slug 竞态失败。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/5660"><img src="https://img.shields.io/badge/merged-5660-2ea44f?style=flat-square" alt="merged 5660"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
-        <td>fix(gitlab): import newly selected paths when commit is unchanged</td>
+        <td>GitLab 增量同步在 commit 未变时，也能导入新勾选的路径。</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/5718"><img src="https://img.shields.io/badge/merged-5718-2ea44f?style=flat-square" alt="merged 5718"/></a></td>
       </tr>
   <tr>
@@ -184,12 +242,12 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/zhayujie/CowAgent"><span>zhayujie/</span><br><strong>CowAgent</strong></a></td>
-        <td>feat(docker): add optional Agent Mail compose profile</td>
+        <td>新增可选的 Agent Mail Docker Compose profile，按需启用邮件协同服务。</td>
         <td><a href="https://github.com/zhayujie/CowAgent/pull/3236"><img src="https://img.shields.io/badge/merged-3236-2ea44f?style=flat-square" alt="merged 3236"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/zhayujie/CowAgent"><span>zhayujie/</span><br><strong>CowAgent</strong></a></td>
-        <td>fix: keep tool-call breadcrumb through context compaction</td>
+        <td>上下文压缩期间保留 tool-call breadcrumb，避免多步调用轨迹丢失。</td>
         <td><a href="https://github.com/zhayujie/CowAgent/pull/3634"><img src="https://img.shields.io/badge/merged-3634-2ea44f?style=flat-square" alt="merged 3634"/></a></td>
       </tr>
   <tr>
@@ -202,38 +260,38 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python"><span>anthropics/</span><br><strong>anthropic-sdk-python</strong></a></td>
-        <td>fix(streaming): keep stop_* when a later message_delta omits them</td>
+        <td>流式后续 <code>message_delta</code> 省略 <code>stop_*</code> 字段时保留已收到的终止状态。</td>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python/pull/1941"><img src="https://img.shields.io/badge/review-1941-d4a72c?style=flat-square" alt="review 1941"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/anthropics/sandbox-runtime"><span>anthropics/</span><br><strong>sandbox-runtime</strong></a></td>
-        <td>区分 whichSync 超时与二进制不存在。</td>
+        <td>区分 <code>whichSync</code> 超时与二进制不存在。</td>
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/567"><img src="https://img.shields.io/badge/review-567-d4a72c?style=flat-square" alt="review 567"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/anthropics/sandbox-runtime"><span>anthropics/</span><br><strong>sandbox-runtime</strong></a></td>
-        <td>仅当正文实际变化时才保留 Content-Length 处理。</td>
+        <td>仅当正文实际变化时才保留 <code>Content-Length</code> 处理。</td>
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/568"><img src="https://img.shields.io/badge/review-568-d4a72c?style=flat-square" alt="review 568"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/anthropics/sandbox-runtime"><span>anthropics/</span><br><strong>sandbox-runtime</strong></a></td>
-        <td>feat: deny unlink/rename inside write-allowed paths</td>
+        <td>在允许写入路径内拦截 <code>unlink</code> / <code>rename</code>，防止绕过沙箱删除。</td>
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/572"><img src="https://img.shields.io/badge/review-572-d4a72c?style=flat-square" alt="review 572"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
-        <td>fix(chunk): do not let split fallback re-emit chunks a postprocess filter dropped</td>
+        <td>修复切分回退重新吐出已被后处理过滤器丢弃分块的问题。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/21632"><img src="https://img.shields.io/badge/review-21632-d4a72c?style=flat-square" alt="review 21632"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
-        <td>fix(auth): base64-decode RSA-decrypted passwords so SPA login works</td>
+        <td>对 RSA 解密后的密码执行 Base64 解码，修复 SPA 登录失败。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/22613"><img src="https://img.shields.io/badge/review-22613-d4a72c?style=flat-square" alt="review 22613"/></a></td>
       </tr>
   <tr>
-        <td><a href="https://github.com/processing/p5.js"><span>processing/</span><br><strong>p5.js</strong></a></td>
-        <td>docs: 将 @tsumon 加入 p5.js 代码贡献者名单。</td>
-        <td><a href="https://github.com/processing/p5.js/pull/9196"><img src="https://img.shields.io/badge/review-9196-d4a72c?style=flat-square" alt="review 9196"/></a></td>
+        <td><a href="https://github.com/run-llama/liteparse"><span>run-llama/</span><br><strong>liteparse</strong></a></td>
+        <td>提取阶段忽略白色遮盖框上的文字下划线，避免误标。</td>
+        <td><a href="https://github.com/run-llama/liteparse/pull/720"><img src="https://img.shields.io/badge/review-720-d4a72c?style=flat-square" alt="review 720"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
@@ -242,12 +300,12 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
-        <td>fix: fall back when a node summary hits the output limit</td>
+        <td>节点摘要触发输出长度上限时自动降级回退，避免整次索引中断。</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/731"><img src="https://img.shields.io/badge/review-731-d4a72c?style=flat-square" alt="review 731"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
-        <td>fix(examples): migrate Markdown and vision demos off GPT-4.1</td>
+        <td>将 Markdown 与视觉示例从 GPT-4.1 迁移至当前可用模型。</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/736"><img src="https://img.shields.io/badge/review-736-d4a72c?style=flat-square" alt="review 736"/></a></td>
       </tr>
   <!-- contribution-log:rows:end -->
@@ -264,6 +322,7 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
 
 <p align="center">
   <a href="https://github.com/tsumon?tab=repositories">All repositories</a>
-  · <a href="https://tsumon.github.io">Read the guide</a>
+  · <a href="https://tsumon.github.io">看得见的大模型</a>
+  · <a href="https://tsumon.github.io/understanding-lab/">Understanding Lab</a>
   · <a href="https://github.com/tsumon/tsumon">Profile source</a>
 </p>

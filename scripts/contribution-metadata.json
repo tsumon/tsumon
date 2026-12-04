@@ -5,33 +5,224 @@
     "open-webui/open-webui#30120",
     "open-webui/open-webui#30122"
   ],
-  "manual": {
-    "processing/p5.js#9196": {
-      "title": "docs: add tsumon as a contributor for code",
-      "html_url": "https://github.com/processing/p5.js/pull/9196",
-      "state": "open"
+  "manual": {},
+  "repositories": {
+    "Tencent/WeKnora": {
+      "displayName": "WeKnora"
+    },
+    "zhayujie/CowAgent": {
+      "displayName": "CowAgent"
+    },
+    "infiniflow/ragflow": {
+      "displayName": "RAGFlow"
+    },
+    "1Panel-dev/MaxKB": {
+      "displayName": "MaxKB"
+    },
+    "OpenHands/OpenHands": {
+      "displayName": "OpenHands"
+    },
+    "open-webui/open-webui": {
+      "displayName": "Open WebUI"
+    },
+    "processing/p5.js": {
+      "displayName": "p5.js"
+    },
+    "run-llama/liteparse": {
+      "displayName": "LiteParse"
+    },
+    "VectifyAI/PageIndex": {
+      "displayName": "PageIndex"
+    },
+    "anthropics/sandbox-runtime": {
+      "displayName": "sandbox-runtime"
+    },
+    "anthropics/anthropic-sdk-python": {
+      "displayName": "anthropic-sdk-python"
+    },
+    "stablyai/orca": {
+      "displayName": "Orca"
+    },
+    "666ghj/BettaFish": {
+      "displayName": "BettaFish"
     }
   },
   "entries": {
+    "Tencent/WeKnora#3411": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "修复 taxonomy 文件夹 / 条目嵌入时忽略 BATCH_EMBED_SIZE。",
+      "summary": "Honor BATCH_EMBED_SIZE for taxonomy embeddings"
+    },
+    "Tencent/WeKnora#3618": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "修复 Lite 启动时未加载 .env 配置，并保留 ENV_FILE 与进程变量优先级。",
+      "summary": "Load dotenv files before Lite startup while preserving ENV_FILE precedence"
+    },
+    "Tencent/WeKnora#3723": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "Wiki 源文档查询失败时保留待处理任务，交由重试机制恢复。",
+      "summary": "Keep pending wiki tasks on transient source lookup errors"
+    },
+    "Tencent/WeKnora#3807": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "OpenRouter 旧版默认 thinking_control 不再覆盖原生 reasoning 设置。",
+      "summary": "Preserve OpenRouter native reasoning settings over legacy defaults",
+      "highlight": true
+    },
+    "Tencent/WeKnora#4196": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "导入非联合 skills.sh 技能时补充明确错误提示，避免静默失败。",
+      "summary": "Explain unfederated skills.sh import errors clearly"
+    },
+    "Tencent/WeKnora#4292": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "知识库删除时为 Wiki 清理分配独立长超时预算，避免误超时中断。",
+      "summary": "Give wiki cleanup its own longer timeout budget on KB deletion"
+    },
+    "Tencent/WeKnora#4621": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "补齐缺失的 <code>POST /knowledge-bases/:id/rebuild-index</code> 路由。",
+      "summary": "Restore missing POST /knowledge-bases/:id/rebuild-index route"
+    },
+    "Tencent/WeKnora#5621": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "修复单个位移单元导致后续 source locator 全部失配的问题。",
+      "summary": "Prevent a displaced unit from orphaning downstream source locators"
+    },
+    "Tencent/WeKnora#5660": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "批量写入 Wiki 时改为 get-or-create，避免并发 slug 竞态失败。",
+      "summary": "Survive batch wiki ingest slug races via get-or-create",
+      "highlight": true
+    },
+    "Tencent/WeKnora#5718": {
+      "repositoryName": "Tencent/WeKnora",
+      "description": "GitLab 增量同步在 commit 未变时，也能导入新勾选的路径。",
+      "summary": "Import newly selected GitLab paths during incremental sync",
+      "highlight": true
+    },
+    "infiniflow/ragflow#21632": {
+      "repositoryName": "infiniflow/ragflow",
+      "description": "修复切分回退重新吐出已被后处理过滤器丢弃分块的问题。",
+      "summary": "Prevent split fallback from re-emitting postprocess-filtered chunks"
+    },
+    "infiniflow/ragflow#22215": {
+      "repositoryName": "infiniflow/ragflow",
+      "description": "向 Infinity MatchDense 透传 HNSW 搜索宽度 <code>ef</code>，避免稠密检索召回受限于 <code>topN</code>。",
+      "summary": "Pass HNSW search breadth (ef) to Infinity MatchDense so dense recall is not capped at topN"
+    },
+    "infiniflow/ragflow#22613": {
+      "repositoryName": "infiniflow/ragflow",
+      "description": "对 RSA 解密后的密码执行 Base64 解码，修复 SPA 登录失败。",
+      "summary": "Base64-decode RSA-decrypted passwords so SPA login works"
+    },
     "zhayujie/CowAgent#3154": {
       "repositoryName": "zhayujie/CowAgent",
-      "description": "控制台侧栏版本号一键源码更新，修 <a href=\"https://github.com/zhayujie/CowAgent/issues/3148\">#3148</a>。"
-    },
-    "open-webui/open-webui#30043": {
-      "repositoryName": "open-webui/open-webui",
-      "description": "简体中文 i18n 翻译改进。"
-    },
-    "zhayujie/CowAgent#3161": {
-      "repositoryName": "zhayujie/CowAgent",
-      "description": "钉钉收文件，交给 agent。"
+      "description": "控制台侧栏版本号一键源码更新，修 <a href=\"https://github.com/zhayujie/CowAgent/issues/3148\">#3148</a>。",
+      "summary": "One-click source update from the Web console version menu"
     },
     "zhayujie/CowAgent#3155": {
       "repositoryName": "zhayujie/CowAgent",
-      "description": "Web / 桌面配置 MCP 和 skills，修 <a href=\"https://github.com/zhayujie/CowAgent/issues/3114\">#3114</a>。"
+      "description": "Web / 桌面配置 MCP 和 skills，修 <a href=\"https://github.com/zhayujie/CowAgent/issues/3114\">#3114</a>。",
+      "summary": "MCP &amp; skill configuration in web / desktop consoles",
+      "highlight": true
+    },
+    "zhayujie/CowAgent#3161": {
+      "repositoryName": "zhayujie/CowAgent",
+      "description": "钉钉收文件，交给 agent。",
+      "summary": "Receive and cache DingTalk file attachments for agents"
     },
     "zhayujie/CowAgent#3162": {
       "repositoryName": "zhayujie/CowAgent",
-      "description": "钉钉流式 markdown 卡片。"
+      "description": "钉钉流式 markdown 卡片。",
+      "summary": "Stream DingTalk replies into AI Markdown cards"
+    },
+    "zhayujie/CowAgent#3190": {
+      "repositoryName": "zhayujie/CowAgent",
+      "description": "LLM 流式输出期间探测 steer inbox。",
+      "summary": "Probe steer inbox during LLM streaming"
+    },
+    "zhayujie/CowAgent#3236": {
+      "repositoryName": "zhayujie/CowAgent",
+      "description": "新增可选的 Agent Mail Docker Compose profile，按需启用邮件协同服务。",
+      "summary": "Optional Agent Mail Docker Compose profile",
+      "highlight": true
+    },
+    "zhayujie/CowAgent#3634": {
+      "repositoryName": "zhayujie/CowAgent",
+      "description": "上下文压缩期间保留 tool-call breadcrumb，避免多步调用轨迹丢失。",
+      "summary": "Preserve tool-call breadcrumbs through context compaction",
+      "highlight": true
+    },
+    "1Panel-dev/MaxKB#7182": {
+      "repositoryName": "1Panel-dev/MaxKB",
+      "description": "工作流工具跳过降级工具记录，避免异常工具污染执行链路（修 <a href=\"https://github.com/1Panel-dev/MaxKB/issues/7053\">#7053</a>）。",
+      "summary": "Skip degraded tool records for workflow tools"
+    },
+    "OpenHands/OpenHands#17410": {
+      "repositoryName": "OpenHands/OpenHands",
+      "description": "README Node.js 版本要求与 <code>engines.node</code> 对齐。",
+      "summary": "Align README Node.js version requirement with engines.node"
+    },
+    "open-webui/open-webui#30043": {
+      "repositoryName": "open-webui/open-webui",
+      "description": "简体中文 i18n 翻译改进。",
+      "summary": "Improve Simplified Chinese i18n translations"
+    },
+    "open-webui/open-webui#30123": {
+      "repositoryName": "open-webui/open-webui",
+      "description": "持久化 admin settings 中的 OAuth blocked groups。",
+      "summary": "Persist OAuth blocked groups in admin settings"
+    },
+    "processing/p5.js#9188": {
+      "repositoryName": "processing/p5.js",
+      "description": "从 AST 解析 p5.strands 回调参数与函数体，修复单参数箭头函数（修 <a href=\"https://github.com/processing/p5.js/issues/9180\">#9180</a>）。",
+      "summary": "Parse p5.strands callback parameters and bodies from the AST"
+    },
+    "run-llama/liteparse#720": {
+      "repositoryName": "run-llama/liteparse",
+      "description": "提取阶段忽略白色遮盖框上的文字下划线，避免误标。",
+      "summary": "Avoid underlining text on white paint-over boxes during extraction"
+    },
+    "VectifyAI/PageIndex#731": {
+      "repositoryName": "VectifyAI/PageIndex",
+      "description": "节点摘要触发输出长度上限时自动降级回退，避免整次索引中断。",
+      "summary": "Fall back when a node summary hits the output token limit"
+    },
+    "VectifyAI/PageIndex#736": {
+      "repositoryName": "VectifyAI/PageIndex",
+      "description": "将 Markdown 与视觉示例从 GPT-4.1 迁移至当前可用模型。",
+      "summary": "Migrate Markdown and vision example demos off GPT-4.1"
+    },
+    "anthropics/anthropic-sdk-python#1941": {
+      "repositoryName": "anthropics/anthropic-sdk-python",
+      "description": "流式后续 <code>message_delta</code> 省略 <code>stop_*</code> 字段时保留已收到的终止状态。",
+      "summary": "Preserve stop_* fields when a later streaming message_delta omits them"
+    },
+    "anthropics/sandbox-runtime#567": {
+      "repositoryName": "anthropics/sandbox-runtime",
+      "description": "区分 <code>whichSync</code> 超时与二进制不存在。",
+      "summary": "Distinguish whichSync timeouts from missing binaries"
+    },
+    "anthropics/sandbox-runtime#568": {
+      "repositoryName": "anthropics/sandbox-runtime",
+      "description": "仅当正文实际变化时才保留 <code>Content-Length</code> 处理。",
+      "summary": "Preserve Content-Length only when substituted body length changes"
+    },
+    "anthropics/sandbox-runtime#572": {
+      "repositoryName": "anthropics/sandbox-runtime",
+      "description": "在允许写入路径内拦截 <code>unlink</code> / <code>rename</code>，防止绕过沙箱删除。",
+      "summary": "Deny unlink and rename inside write-allowed sandbox paths"
+    },
+    "stablyai/orca#21451": {
+      "repositoryName": "stablyai/orca",
+      "description": "修复 git username 探测超时时静默丢失前缀。",
+      "summary": "Fail worktree create cleanly when git-username probe times out"
+    },
+    "666ghj/BettaFish#718": {
+      "repositoryName": "666ghj/BettaFish",
+      "description": "PDF 导出文件名防路径穿越。",
+      "summary": "Sanitize PDF export filenames against path traversal"
     },
     "openai/openai-agents-python#5013": {
       "repositoryName": "openai/openai-agents-python",
@@ -41,18 +232,6 @@
       "repositoryName": "stablyai/orca",
       "description": "Dashboard 别把还活着的 structured chat 当成死终端。"
     },
-    "666ghj/BettaFish#718": {
-      "repositoryName": "666ghj/BettaFish",
-      "description": "PDF 导出文件名防路径穿越。"
-    },
-    "processing/p5.js#9188": {
-      "repositoryName": "processing/p5.js",
-      "description": "修复 p5.strands 单参数箭头函数解析，解决 <a href=\"https://github.com/processing/p5.js/issues/9180\">#9180</a>。"
-    },
-    "processing/p5.js#9196": {
-      "repositoryName": "processing/p5.js",
-      "description": "docs: 将 @tsumon 加入 p5.js 代码贡献者名单。"
-    },
     "matplotlib/matplotlib#32355": {
       "repositoryName": "matplotlib/matplotlib",
       "description": "修复 x tick label baseline 对齐问题。"
@@ -61,14 +240,6 @@
       "repositoryName": "matplotlib/matplotlib",
       "description": "修复空 X 与空 tick_labels 导致的 boxplot 异常。"
     },
-    "stablyai/orca#21451": {
-      "repositoryName": "stablyai/orca",
-      "description": "修复 git username 探测超时时静默丢失前缀。"
-    },
-    "zhayujie/CowAgent#3190": {
-      "repositoryName": "zhayujie/CowAgent",
-      "description": "LLM 流式输出期间探测 steer inbox。"
-    },
     "openai/openai-agents-js#1943": {
       "repositoryName": "openai/openai-agents-js",
       "description": "流式 abort reconciliation 补齐 computer_call。"
@@ -76,38 +247,6 @@
     "openclaw/openclaw#151811": {
       "repositoryName": "openclaw/openclaw",
       "description": "握手时从客户端授予 markdownDetails，不再从 channel name 推断。"
-    },
-    "anthropics/sandbox-runtime#567": {
-      "repositoryName": "anthropics/sandbox-runtime",
-      "description": "区分 whichSync 超时与二进制不存在。"
-    },
-    "anthropics/sandbox-runtime#568": {
-      "repositoryName": "anthropics/sandbox-runtime",
-      "description": "仅当正文实际变化时才保留 Content-Length 处理。"
-    },
-    "Tencent/WeKnora#3411": {
-      "repositoryName": "Tencent/WeKnora",
-      "description": "修复 taxonomy 文件夹 / 条目嵌入时忽略 BATCH_EMBED_SIZE。"
-    },
-    "Tencent/WeKnora#3618": {
-      "repositoryName": "Tencent/WeKnora",
-      "description": "修复 Lite 启动时未加载 .env 配置，并保留 ENV_FILE 与进程变量优先级。"
-    },
-    "Tencent/WeKnora#3723": {
-      "repositoryName": "Tencent/WeKnora",
-      "description": "Wiki 源文档查询失败时保留待处理任务，交由重试机制恢复。"
-    },
-    "Tencent/WeKnora#3807": {
-      "repositoryName": "Tencent/WeKnora",
-      "description": "OpenRouter 旧版默认 thinking_control 不再覆盖原生 reasoning 设置。"
-    },
-    "open-webui/open-webui#30123": {
-      "repositoryName": "open-webui/open-webui",
-      "description": "持久化 admin settings 中的 OAuth blocked groups。"
-    },
-    "OpenHands/OpenHands#17410": {
-      "repositoryName": "OpenHands/OpenHands",
-      "description": "README Node.js 版本与 engines.node 对齐。"
     },
     "huggingface/huggingface_hub#4900": {
       "repositoryName": "huggingface/huggingface_hub",
