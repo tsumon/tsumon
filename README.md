@@ -245,6 +245,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td>fix: fall back when a node summary hits the output limit</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/731"><img src="https://img.shields.io/badge/review-731-d4a72c?style=flat-square" alt="review 731"/></a></td>
       </tr>
+  <tr>
+        <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
+        <td>fix(examples): migrate Markdown and vision demos off GPT-4.1</td>
+        <td><a href="https://github.com/VectifyAI/PageIndex/pull/736"><img src="https://img.shields.io/badge/review-736-d4a72c?style=flat-square" alt="review 736"/></a></td>
+      </tr>
   <!-- contribution-log:rows:end -->
 </table>
 
