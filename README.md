@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-11%20PRs-b8862b?style=flat-square" alt="11 in review" />
+  <img src="https://img.shields.io/badge/in%20review-10%20PRs-b8862b?style=flat-square" alt="10 in review" />
 </p>
 
 <table width="100%">
@@ -253,11 +253,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
   <tr>
     <td colspan="3" align="center"><strong>IN REVIEW</strong> <sub>awaiting maintainer review</sub></td>
   </tr>
-  <tr>
-        <td><a href="https://github.com/666ghj/BettaFish"><span>666ghj/</span><br><strong>BettaFish</strong></a></td>
-        <td>PDF 导出文件名防路径穿越。</td>
-        <td><a href="https://github.com/666ghj/BettaFish/pull/718"><img src="https://img.shields.io/badge/review-718-d4a72c?style=flat-square" alt="review 718"/></a></td>
-      </tr>
   <tr>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python"><span>anthropics/</span><br><strong>anthropic-sdk-python</strong></a></td>
         <td>流式后续 <code>message_delta</code> 省略 <code>stop_*</code> 字段时保留已收到的终止状态。</td>
