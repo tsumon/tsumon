@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-10%20PRs-b8862b?style=flat-square" alt="10 in review" />
+  <img src="https://img.shields.io/badge/in%20review-12%20PRs-b8862b?style=flat-square" alt="12 in review" />
 </p>
 
 <table width="100%">
@@ -282,6 +282,16 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
         <td>对 RSA 解密后的密码执行 Base64 解码，修复 SPA 登录失败。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/22613"><img src="https://img.shields.io/badge/review-22613-d4a72c?style=flat-square" alt="review 22613"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/NousResearch/hermes-agent"><span>NousResearch/</span><br><strong>hermes-agent</strong></a></td>
+        <td>fix(desktop): avoid fork markers on compression continuations</td>
+        <td><a href="https://github.com/NousResearch/hermes-agent/pull/167278"><img src="https://img.shields.io/badge/review-167278-d4a72c?style=flat-square" alt="review 167278"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/raphaelmansuy/edgequake"><span>raphaelmansuy/</span><br><strong>edgequake</strong></a></td>
+        <td>fix(query): render command-free escaped display math</td>
+        <td><a href="https://github.com/raphaelmansuy/edgequake/pull/584"><img src="https://img.shields.io/badge/review-584-d4a72c?style=flat-square" alt="review 584"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/run-llama/liteparse"><span>run-llama/</span><br><strong>liteparse</strong></a></td>
