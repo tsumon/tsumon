@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-11%20PRs-b8862b?style=flat-square" alt="11 in review" />
+  <img src="https://img.shields.io/badge/in%20review-10%20PRs-b8862b?style=flat-square" alt="10 in review" />
 </p>
 
 <table width="100%">
@@ -287,11 +287,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/raphaelmansuy/edgequake"><span>raphaelmansuy/</span><br><strong>edgequake</strong></a></td>
         <td>fix(query): render command-free escaped display math</td>
         <td><a href="https://github.com/raphaelmansuy/edgequake/pull/584"><img src="https://img.shields.io/badge/review-584-d4a72c?style=flat-square" alt="review 584"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/run-llama/liteparse"><span>run-llama/</span><br><strong>liteparse</strong></a></td>
-        <td>提取阶段忽略白色遮盖框上的文字下划线，避免误标。</td>
-        <td><a href="https://github.com/run-llama/liteparse/pull/720"><img src="https://img.shields.io/badge/review-720-d4a72c?style=flat-square" alt="review 720"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
