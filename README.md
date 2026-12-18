@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-10%20PRs-b8862b?style=flat-square" alt="10 in review" />
+  <img src="https://img.shields.io/badge/in%20review-9%20PRs-b8862b?style=flat-square" alt="9 in review" />
 </p>
 
 <table width="100%">
@@ -272,11 +272,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/anthropics/sandbox-runtime"><span>anthropics/</span><br><strong>sandbox-runtime</strong></a></td>
         <td>在允许写入路径内拦截 <code>unlink</code> / <code>rename</code>，防止绕过沙箱删除。</td>
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/572"><img src="https://img.shields.io/badge/review-572-d4a72c?style=flat-square" alt="review 572"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
-        <td>对 RSA 解密后的密码执行 Base64 解码，修复 SPA 登录失败。</td>
-        <td><a href="https://github.com/infiniflow/ragflow/pull/22613"><img src="https://img.shields.io/badge/review-22613-d4a72c?style=flat-square" alt="review 22613"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/NousResearch/hermes-agent"><span>NousResearch/</span><br><strong>hermes-agent</strong></a></td>
