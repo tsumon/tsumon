@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-20%20across%207%20OSS%20repos-1D7A68?style=flat-square" alt="20 merged across 7 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-9%20PRs-b8862b?style=flat-square" alt="9 in review" />
+  <img src="https://img.shields.io/badge/in%20review-10%20PRs-b8862b?style=flat-square" alt="10 in review" />
 </p>
 
 <table width="100%">
@@ -254,6 +254,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
     <td colspan="3" align="center"><strong>IN REVIEW</strong> <sub>awaiting maintainer review</sub></td>
   </tr>
   <tr>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
+        <td>fix(console): stop single ~ from rendering as strikethrough in chat markdown</td>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9495"><img src="https://img.shields.io/badge/review-9495-d4a72c?style=flat-square" alt="review 9495"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python"><span>anthropics/</span><br><strong>anthropic-sdk-python</strong></a></td>
         <td>流式后续 <code>message_delta</code> 省略 <code>stop_*</code> 字段时保留已收到的终止状态。</td>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python/pull/1941"><img src="https://img.shields.io/badge/review-1941-d4a72c?style=flat-square" alt="review 1941"/></a></td>
@@ -274,6 +279,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/572"><img src="https://img.shields.io/badge/review-572-d4a72c?style=flat-square" alt="review 572"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
+        <td>fix(api): follow drive pagination cursor after an empty page</td>
+        <td><a href="https://github.com/langgenius/dify/pull/49574"><img src="https://img.shields.io/badge/review-49574-d4a72c?style=flat-square" alt="review 49574"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/NousResearch/hermes-agent"><span>NousResearch/</span><br><strong>hermes-agent</strong></a></td>
         <td>fix(desktop): avoid fork markers on compression continuations</td>
         <td><a href="https://github.com/NousResearch/hermes-agent/pull/167278"><img src="https://img.shields.io/badge/review-167278-d4a72c?style=flat-square" alt="review 167278"/></a></td>
@@ -282,11 +292,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/raphaelmansuy/edgequake"><span>raphaelmansuy/</span><br><strong>edgequake</strong></a></td>
         <td>fix(query): render command-free escaped display math</td>
         <td><a href="https://github.com/raphaelmansuy/edgequake/pull/584"><img src="https://img.shields.io/badge/review-584-d4a72c?style=flat-square" alt="review 584"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
-        <td>修复 git username 探测超时时静默丢失前缀。</td>
-        <td><a href="https://github.com/stablyai/orca/pull/21451"><img src="https://img.shields.io/badge/review-21451-d4a72c?style=flat-square" alt="review 21451"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
