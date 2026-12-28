@@ -87,7 +87,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 
 <!-- contribution-summary:start -->
 <p>
-  <img src="https://img.shields.io/badge/merged-21%20across%208%20OSS%20repos-1D7A68?style=flat-square" alt="21 merged across 8 OSS repos" />
+  <img src="https://img.shields.io/badge/merged-26%20across%209%20OSS%20repos-1D7A68?style=flat-square" alt="26 merged across 9 OSS repos" />
   <img src="https://img.shields.io/badge/in%20review-18%20PRs-b8862b?style=flat-square" alt="18 in review" />
 </p>
 
@@ -104,13 +104,23 @@ External open-source pull requests, automatically aggregated and synced daily fr
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/zhayujie/CowAgent"><strong>CowAgent</strong></a><br><sub>zhayujie/CowAgent</sub></td>
-    <td align="center" valign="top"><strong>7</strong></td>
-    <td valign="top">Preserve tool-call breadcrumbs through context compaction (<a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a>) · Optional Agent Mail Docker Compose profile (<a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a>) · MCP &amp; skill configuration in web / desktop consoles (<a href="https://github.com/zhayujie/CowAgent/pull/3155">#3155</a>)<br><sub>All 7 merged PRs: <a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3190">#3190</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3162">#3162</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3161">#3161</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3155">#3155</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3154">#3154</a></sub></td>
+    <td align="center" valign="top"><strong>8</strong></td>
+    <td valign="top">fix(web): list legacy single-provider custom models in session picker (<a href="https://github.com/zhayujie/CowAgent/pull/4666">#4666</a>) · Preserve tool-call breadcrumbs through context compaction (<a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a>) · Optional Agent Mail Docker Compose profile (<a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a>)<br><sub>All 8 merged PRs: <a href="https://github.com/zhayujie/CowAgent/pull/4666">#4666</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3634">#3634</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3236">#3236</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3190">#3190</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3162">#3162</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3161">#3161</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3155">#3155</a> · <a href="https://github.com/zhayujie/CowAgent/pull/3154">#3154</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/stablyai/orca"><strong>Orca</strong></a><br><sub>stablyai/orca</sub></td>
+    <td align="center" valign="top"><strong>4</strong></td>
+    <td valign="top">fix(usage): count both spellings of an accented macOS folder as one project (<a href="https://github.com/stablyai/orca/pull/87329">#87329</a>) · fix(tasks): keep explicit closed state on draft PR searches (<a href="https://github.com/stablyai/orca/pull/87327">#87327</a>) · fix(browser): advertise tab profile switch when orcad&#39;s sidecar supports it (<a href="https://github.com/stablyai/orca/pull/86963">#86963</a>)<br><sub>All 4 merged PRs: <a href="https://github.com/stablyai/orca/pull/87329">#87329</a> · <a href="https://github.com/stablyai/orca/pull/87327">#87327</a> · <a href="https://github.com/stablyai/orca/pull/86963">#86963</a> · <a href="https://github.com/stablyai/orca/pull/85098">#85098</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/1Panel-dev/MaxKB"><strong>MaxKB</strong></a><br><sub>1Panel-dev/MaxKB</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
     <td valign="top">Skip degraded tool records for workflow tools (<a href="https://github.com/1Panel-dev/MaxKB/pull/7182">#7182</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/bytedance/deer-flow"><strong>deer-flow</strong></a><br><sub>bytedance/deer-flow</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">fix(pii): redact API keys written next to CJK text (<a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a>)</td>
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/infiniflow/ragflow"><strong>RAGFlow</strong></a><br><sub>infiniflow/ragflow</sub></td>
@@ -131,11 +141,6 @@ External open-source pull requests, automatically aggregated and synced daily fr
     <td valign="top"><a href="https://github.com/processing/p5.js"><strong>p5.js</strong></a><br><sub>processing/p5.js</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
     <td valign="top">Parse p5.strands callback parameters and bodies from the AST (<a href="https://github.com/processing/p5.js/pull/9188">#9188</a>)</td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/stablyai/orca"><strong>Orca</strong></a><br><sub>stablyai/orca</sub></td>
-    <td align="center" valign="top"><strong>1</strong></td>
-    <td valign="top">fix(repos): clear the base branch on a paired server when choosing &quot;Use primary&quot; (<a href="https://github.com/stablyai/orca/pull/85098">#85098</a>)</td>
   </tr>
 </table>
 <!-- contribution-summary:end -->
@@ -161,6 +166,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/1Panel-dev/MaxKB/pull/7182"><img src="https://img.shields.io/badge/merged-7182-2ea44f?style=flat-square" alt="merged 7182"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
+        <td>fix(pii): redact API keys written next to CJK text</td>
+        <td><a href="https://github.com/bytedance/deer-flow/pull/9838"><img src="https://img.shields.io/badge/merged-9838-2ea44f?style=flat-square" alt="merged 9838"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
         <td>向 Infinity MatchDense 透传 HNSW 搜索宽度 <code>ef</code>，避免稠密检索召回受限于 <code>topN</code>。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/22215"><img src="https://img.shields.io/badge/merged-22215-2ea44f?style=flat-square" alt="merged 22215"/></a></td>
@@ -184,6 +194,21 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
         <td>fix(repos): clear the base branch on a paired server when choosing &quot;Use primary&quot;</td>
         <td><a href="https://github.com/stablyai/orca/pull/85098"><img src="https://img.shields.io/badge/merged-85098-2ea44f?style=flat-square" alt="merged 85098"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
+        <td>fix(browser): advertise tab profile switch when orcad&#39;s sidecar supports it</td>
+        <td><a href="https://github.com/stablyai/orca/pull/86963"><img src="https://img.shields.io/badge/merged-86963-2ea44f?style=flat-square" alt="merged 86963"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
+        <td>fix(tasks): keep explicit closed state on draft PR searches</td>
+        <td><a href="https://github.com/stablyai/orca/pull/87327"><img src="https://img.shields.io/badge/merged-87327-2ea44f?style=flat-square" alt="merged 87327"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
+        <td>fix(usage): count both spellings of an accented macOS folder as one project</td>
+        <td><a href="https://github.com/stablyai/orca/pull/87329"><img src="https://img.shields.io/badge/merged-87329-2ea44f?style=flat-square" alt="merged 87329"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
@@ -261,6 +286,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/zhayujie/CowAgent/pull/3634"><img src="https://img.shields.io/badge/merged-3634-2ea44f?style=flat-square" alt="merged 3634"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/zhayujie/CowAgent"><span>zhayujie/</span><br><strong>CowAgent</strong></a></td>
+        <td>fix(web): list legacy single-provider custom models in session picker</td>
+        <td><a href="https://github.com/zhayujie/CowAgent/pull/4666"><img src="https://img.shields.io/badge/merged-4666-2ea44f?style=flat-square" alt="merged 4666"/></a></td>
+      </tr>
+  <tr>
     <td colspan="3" align="center"><strong>IN REVIEW</strong> <sub>awaiting maintainer review</sub></td>
   </tr>
   <tr>
@@ -272,11 +302,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
         <td>fix(console): stop single ~ from rendering as strikethrough in chat markdown</td>
         <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9495"><img src="https://img.shields.io/badge/review-9495-d4a72c?style=flat-square" alt="review 9495"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
-        <td>fix(cli): stop cron update crashing when converting a text job to an agent job</td>
-        <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9511"><img src="https://img.shields.io/badge/review-9511-d4a72c?style=flat-square" alt="review 9511"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python"><span>anthropics/</span><br><strong>anthropic-sdk-python</strong></a></td>
@@ -299,9 +324,19 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/572"><img src="https://img.shields.io/badge/review-572-d4a72c?style=flat-square" alt="review 572"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/BerriAI/litellm"><span>BerriAI/</span><br><strong>litellm</strong></a></td>
+        <td>fix(anthropic): emit one tool_result shape for string and list tool content</td>
+        <td><a href="https://github.com/BerriAI/litellm/pull/62028"><img src="https://img.shields.io/badge/review-62028-d4a72c?style=flat-square" alt="review 62028"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
-        <td>fix(pii): redact API keys written next to CJK text</td>
-        <td><a href="https://github.com/bytedance/deer-flow/pull/9838"><img src="https://img.shields.io/badge/review-9838-d4a72c?style=flat-square" alt="review 9838"/></a></td>
+        <td>fix(runtime): report a cancelled child task as a run error, not an interrupt</td>
+        <td><a href="https://github.com/bytedance/deer-flow/pull/9941"><img src="https://img.shields.io/badge/review-9941-d4a72c?style=flat-square" alt="review 9941"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/getzep/graphiti"><span>getzep/</span><br><strong>graphiti</strong></a></td>
+        <td>fix(edges): contradiction wins when a fact is both duplicate and contradicted</td>
+        <td><a href="https://github.com/getzep/graphiti/pull/2398"><img src="https://img.shields.io/badge/review-2398-d4a72c?style=flat-square" alt="review 2398"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/google-gemini/gemini-cli"><span>google-gemini/</span><br><strong>gemini-cli</strong></a></td>
@@ -319,11 +354,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/langgenius/dify/pull/49625"><img src="https://img.shields.io/badge/review-49625-d4a72c?style=flat-square" alt="review 49625"/></a></td>
       </tr>
   <tr>
-        <td><a href="https://github.com/NousResearch/hermes-agent"><span>NousResearch/</span><br><strong>hermes-agent</strong></a></td>
-        <td>fix(desktop): avoid fork markers on compression continuations</td>
-        <td><a href="https://github.com/NousResearch/hermes-agent/pull/167278"><img src="https://img.shields.io/badge/review-167278-d4a72c?style=flat-square" alt="review 167278"/></a></td>
-      </tr>
-  <tr>
         <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
         <td>fix(google): inline local $ref schemas in sanitizeSchemaForGemini</td>
         <td><a href="https://github.com/promptfoo/promptfoo/pull/13584"><img src="https://img.shields.io/badge/review-13584-d4a72c?style=flat-square" alt="review 13584"/></a></td>
@@ -339,6 +369,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/Tencent/WeKnora/pull/7296"><img src="https://img.shields.io/badge/review-7296-d4a72c?style=flat-square" alt="review 7296"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
+        <td>fix(feishu): replace card with static final content at EndStream</td>
+        <td><a href="https://github.com/Tencent/WeKnora/pull/7346"><img src="https://img.shields.io/badge/review-7346-d4a72c?style=flat-square" alt="review 7346"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
         <td>节点摘要触发输出长度上限时自动降级回退，避免整次索引中断。</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/731"><img src="https://img.shields.io/badge/review-731-d4a72c?style=flat-square" alt="review 731"/></a></td>
@@ -347,11 +382,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
         <td>将 Markdown 与视觉示例从 GPT-4.1 迁移至当前可用模型。</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/736"><img src="https://img.shields.io/badge/review-736-d4a72c?style=flat-square" alt="review 736"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/zhayujie/CowAgent"><span>zhayujie/</span><br><strong>CowAgent</strong></a></td>
-        <td>fix(web): list legacy single-provider custom models in session picker</td>
-        <td><a href="https://github.com/zhayujie/CowAgent/pull/4666"><img src="https://img.shields.io/badge/review-4666-d4a72c?style=flat-square" alt="review 4666"/></a></td>
       </tr>
   <!-- contribution-log:rows:end -->
 </table>
