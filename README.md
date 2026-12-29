@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-26%20across%209%20OSS%20repos-1D7A68?style=flat-square" alt="26 merged across 9 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-18%20PRs-b8862b?style=flat-square" alt="18 in review" />
+  <img src="https://img.shields.io/badge/in%20review-25%20PRs-b8862b?style=flat-square" alt="25 in review" />
 </p>
 
 <table width="100%">
@@ -304,6 +304,16 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9495"><img src="https://img.shields.io/badge/review-9495-d4a72c?style=flat-square" alt="review 9495"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
+        <td>fix(agents): honor supports_audio=false and recognize the input_audio rejection</td>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9538"><img src="https://img.shields.io/badge/review-9538-d4a72c?style=flat-square" alt="review 9538"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
+        <td>fix(sandbox): enforce deny_paths under system read-only paths</td>
+        <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9539"><img src="https://img.shields.io/badge/review-9539-d4a72c?style=flat-square" alt="review 9539"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python"><span>anthropics/</span><br><strong>anthropic-sdk-python</strong></a></td>
         <td>流式后续 <code>message_delta</code> 省略 <code>stop_*</code> 字段时保留已收到的终止状态。</td>
         <td><a href="https://github.com/anthropics/anthropic-sdk-python/pull/1941"><img src="https://img.shields.io/badge/review-1941-d4a72c?style=flat-square" alt="review 1941"/></a></td>
@@ -324,6 +334,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/anthropics/sandbox-runtime/pull/572"><img src="https://img.shields.io/badge/review-572-d4a72c?style=flat-square" alt="review 572"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/assafelovic/gpt-researcher"><span>assafelovic/</span><br><strong>gpt-researcher</strong></a></td>
+        <td>fix(markdown): keep HTML line breaks in extracted section text</td>
+        <td><a href="https://github.com/assafelovic/gpt-researcher/pull/2689"><img src="https://img.shields.io/badge/review-2689-d4a72c?style=flat-square" alt="review 2689"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/BerriAI/litellm"><span>BerriAI/</span><br><strong>litellm</strong></a></td>
         <td>fix(anthropic): emit one tool_result shape for string and list tool content</td>
         <td><a href="https://github.com/BerriAI/litellm/pull/62028"><img src="https://img.shields.io/badge/review-62028-d4a72c?style=flat-square" alt="review 62028"/></a></td>
@@ -334,6 +349,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/bytedance/deer-flow/pull/9941"><img src="https://img.shields.io/badge/review-9941-d4a72c?style=flat-square" alt="review 9941"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
+        <td>fix(skills): ignore directory mtime drift in shared projection views</td>
+        <td><a href="https://github.com/bytedance/deer-flow/pull/9968"><img src="https://img.shields.io/badge/review-9968-d4a72c?style=flat-square" alt="review 9968"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/getzep/graphiti"><span>getzep/</span><br><strong>graphiti</strong></a></td>
         <td>fix(edges): contradiction wins when a fact is both duplicate and contradicted</td>
         <td><a href="https://github.com/getzep/graphiti/pull/2398"><img src="https://img.shields.io/badge/review-2398-d4a72c?style=flat-square" alt="review 2398"/></a></td>
@@ -342,6 +362,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/google-gemini/gemini-cli"><span>google-gemini/</span><br><strong>gemini-cli</strong></a></td>
         <td>fix(cli): keep settings.json symlink intact on save by writing through to its target</td>
         <td><a href="https://github.com/google-gemini/gemini-cli/pull/31089"><img src="https://img.shields.io/badge/review-31089-d4a72c?style=flat-square" alt="review 31089"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(settings): add SiliconFlow China/Global region selector</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4091"><img src="https://img.shields.io/badge/review-4091-d4a72c?style=flat-square" alt="review 4091"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
@@ -357,6 +382,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
         <td>fix(google): inline local $ref schemas in sanitizeSchemaForGemini</td>
         <td><a href="https://github.com/promptfoo/promptfoo/pull/13584"><img src="https://img.shields.io/badge/review-13584-d4a72c?style=flat-square" alt="review 13584"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
+        <td>fix(util): accept uppercase/mixed-case ;base64 indicator in parseDataUrl</td>
+        <td><a href="https://github.com/promptfoo/promptfoo/pull/13650"><img src="https://img.shields.io/badge/review-13650-d4a72c?style=flat-square" alt="review 13650"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/raphaelmansuy/edgequake"><span>raphaelmansuy/</span><br><strong>edgequake</strong></a></td>
@@ -382,6 +412,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
         <td>将 Markdown 与视觉示例从 GPT-4.1 迁移至当前可用模型。</td>
         <td><a href="https://github.com/VectifyAI/PageIndex/pull/736"><img src="https://img.shields.io/badge/review-736-d4a72c?style=flat-square" alt="review 736"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/vibrantlabsai/ragas"><span>vibrantlabsai/</span><br><strong>ragas</strong></a></td>
+        <td>fix(cost): return zero totals from CostCallbackHandler before any LLM call</td>
+        <td><a href="https://github.com/vibrantlabsai/ragas/pull/3384"><img src="https://img.shields.io/badge/review-3384-d4a72c?style=flat-square" alt="review 3384"/></a></td>
       </tr>
   <!-- contribution-log:rows:end -->
 </table>
