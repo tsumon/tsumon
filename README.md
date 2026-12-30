@@ -87,8 +87,8 @@ External open-source pull requests, automatically aggregated and synced daily fr
 
 <!-- contribution-summary:start -->
 <p>
-  <img src="https://img.shields.io/badge/merged-26%20across%209%20OSS%20repos-1D7A68?style=flat-square" alt="26 merged across 9 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-25%20PRs-b8862b?style=flat-square" alt="25 in review" />
+  <img src="https://img.shields.io/badge/merged-28%20across%2010%20OSS%20repos-1D7A68?style=flat-square" alt="28 merged across 10 OSS repos" />
+  <img src="https://img.shields.io/badge/in%20review-26%20PRs-b8862b?style=flat-square" alt="26 in review" />
 </p>
 
 <table width="100%">
@@ -113,14 +113,19 @@ External open-source pull requests, automatically aggregated and synced daily fr
     <td valign="top">fix(usage): count both spellings of an accented macOS folder as one project (<a href="https://github.com/stablyai/orca/pull/87329">#87329</a>) · fix(tasks): keep explicit closed state on draft PR searches (<a href="https://github.com/stablyai/orca/pull/87327">#87327</a>) · fix(browser): advertise tab profile switch when orcad&#39;s sidecar supports it (<a href="https://github.com/stablyai/orca/pull/86963">#86963</a>)<br><sub>All 4 merged PRs: <a href="https://github.com/stablyai/orca/pull/87329">#87329</a> · <a href="https://github.com/stablyai/orca/pull/87327">#87327</a> · <a href="https://github.com/stablyai/orca/pull/86963">#86963</a> · <a href="https://github.com/stablyai/orca/pull/85098">#85098</a></sub></td>
   </tr>
   <tr>
+    <td valign="top"><a href="https://github.com/bytedance/deer-flow"><strong>deer-flow</strong></a><br><sub>bytedance/deer-flow</sub></td>
+    <td align="center" valign="top"><strong>2</strong></td>
+    <td valign="top">fix(runtime): report a cancelled child task as a run error, not an interrupt (<a href="https://github.com/bytedance/deer-flow/pull/9941">#9941</a>) · fix(pii): redact API keys written next to CJK text (<a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a>)<br><sub>All 2 merged PRs: <a href="https://github.com/bytedance/deer-flow/pull/9941">#9941</a> · <a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a></sub></td>
+  </tr>
+  <tr>
     <td valign="top"><a href="https://github.com/1Panel-dev/MaxKB"><strong>MaxKB</strong></a><br><sub>1Panel-dev/MaxKB</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
     <td valign="top">Skip degraded tool records for workflow tools (<a href="https://github.com/1Panel-dev/MaxKB/pull/7182">#7182</a>)</td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/bytedance/deer-flow"><strong>deer-flow</strong></a><br><sub>bytedance/deer-flow</sub></td>
+    <td valign="top"><a href="https://github.com/HKUDS/DeepTutor"><strong>DeepTutor</strong></a><br><sub>HKUDS/DeepTutor</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
-    <td valign="top">fix(pii): redact API keys written next to CJK text (<a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a>)</td>
+    <td valign="top">fix(settings): add SiliconFlow China/Global region selector (<a href="https://github.com/HKUDS/DeepTutor/pull/4091">#4091</a>)</td>
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/infiniflow/ragflow"><strong>RAGFlow</strong></a><br><sub>infiniflow/ragflow</sub></td>
@@ -169,6 +174,16 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
         <td>fix(pii): redact API keys written next to CJK text</td>
         <td><a href="https://github.com/bytedance/deer-flow/pull/9838"><img src="https://img.shields.io/badge/merged-9838-2ea44f?style=flat-square" alt="merged 9838"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
+        <td>fix(runtime): report a cancelled child task as a run error, not an interrupt</td>
+        <td><a href="https://github.com/bytedance/deer-flow/pull/9941"><img src="https://img.shields.io/badge/merged-9941-2ea44f?style=flat-square" alt="merged 9941"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(settings): add SiliconFlow China/Global region selector</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4091"><img src="https://img.shields.io/badge/merged-4091-2ea44f?style=flat-square" alt="merged 4091"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
@@ -345,11 +360,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
       </tr>
   <tr>
         <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
-        <td>fix(runtime): report a cancelled child task as a run error, not an interrupt</td>
-        <td><a href="https://github.com/bytedance/deer-flow/pull/9941"><img src="https://img.shields.io/badge/review-9941-d4a72c?style=flat-square" alt="review 9941"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
         <td>fix(skills): ignore directory mtime drift in shared projection views</td>
         <td><a href="https://github.com/bytedance/deer-flow/pull/9968"><img src="https://img.shields.io/badge/review-9968-d4a72c?style=flat-square" alt="review 9968"/></a></td>
       </tr>
@@ -362,11 +372,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/google-gemini/gemini-cli"><span>google-gemini/</span><br><strong>gemini-cli</strong></a></td>
         <td>fix(cli): keep settings.json symlink intact on save by writing through to its target</td>
         <td><a href="https://github.com/google-gemini/gemini-cli/pull/31089"><img src="https://img.shields.io/badge/review-31089-d4a72c?style=flat-square" alt="review 31089"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
-        <td>fix(settings): add SiliconFlow China/Global region selector</td>
-        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4091"><img src="https://img.shields.io/badge/review-4091-d4a72c?style=flat-square" alt="review 4091"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
@@ -394,6 +399,16 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/raphaelmansuy/edgequake/pull/584"><img src="https://img.shields.io/badge/review-584-d4a72c?style=flat-square" alt="review 584"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
+        <td>fix(agent-cli-update): do not treat the native installer&#39;s autoUpdates pair as an opt-out</td>
+        <td><a href="https://github.com/stablyai/orca/pull/93544"><img src="https://img.shields.io/badge/review-93544-d4a72c?style=flat-square" alt="review 93544"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
+        <td>fix(settings): clear default worktree host when its server is removed</td>
+        <td><a href="https://github.com/stablyai/orca/pull/95091"><img src="https://img.shields.io/badge/review-95091-d4a72c?style=flat-square" alt="review 95091"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
         <td>fix(docreader): keep the full page for straight scans instead of content-cropping</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/7296"><img src="https://img.shields.io/badge/review-7296-d4a72c?style=flat-square" alt="review 7296"/></a></td>
@@ -402,6 +417,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
         <td>fix(feishu): replace card with static final content at EndStream</td>
         <td><a href="https://github.com/Tencent/WeKnora/pull/7346"><img src="https://img.shields.io/badge/review-7346-d4a72c?style=flat-square" alt="review 7346"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/topoteretes/cognee"><span>topoteretes/</span><br><strong>cognee</strong></a></td>
+        <td>fix(storage): reject file:// URIs with a non-local host on Unix</td>
+        <td><a href="https://github.com/topoteretes/cognee/pull/7482"><img src="https://img.shields.io/badge/review-7482-d4a72c?style=flat-square" alt="review 7482"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
