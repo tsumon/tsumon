@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-28%20across%2010%20OSS%20repos-1D7A68?style=flat-square" alt="28 merged across 10 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-26%20PRs-b8862b?style=flat-square" alt="26 in review" />
+  <img src="https://img.shields.io/badge/in%20review-34%20PRs-b8862b?style=flat-square" alt="34 in review" />
 </p>
 
 <table width="100%">
@@ -314,6 +314,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/agentscope-ai/agentscope/pull/5135"><img src="https://img.shields.io/badge/review-5135-d4a72c?style=flat-square" alt="review 5135"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/agentscope-ai/agentscope"><span>agentscope-ai/</span><br><strong>agentscope</strong></a></td>
+        <td>fix(rag): stop truncating MilvusLiteStore.list_chunks at 16384 rows</td>
+        <td><a href="https://github.com/agentscope-ai/agentscope/pull/5342"><img src="https://img.shields.io/badge/review-5342-d4a72c?style=flat-square" alt="review 5342"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/agentscope-ai/QwenPaw"><span>agentscope-ai/</span><br><strong>QwenPaw</strong></a></td>
         <td>fix(console): stop single ~ from rendering as strikethrough in chat markdown</td>
         <td><a href="https://github.com/agentscope-ai/QwenPaw/pull/9495"><img src="https://img.shields.io/badge/review-9495-d4a72c?style=flat-square" alt="review 9495"/></a></td>
@@ -364,6 +369,21 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/bytedance/deer-flow/pull/9968"><img src="https://img.shields.io/badge/review-9968-d4a72c?style=flat-square" alt="review 9968"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/bytedance/deer-flow"><span>bytedance/</span><br><strong>deer-flow</strong></a></td>
+        <td>fix(uploads): do not let synthetic hint shadow current upload</td>
+        <td><a href="https://github.com/bytedance/deer-flow/pull/10160"><img src="https://img.shields.io/badge/review-10160-d4a72c?style=flat-square" alt="review 10160"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/crewAIInc/crewAI"><span>crewAIInc/</span><br><strong>crewAI</strong></a></td>
+        <td>fix(a2a): do not report a still-pending task as completed when the stream ends</td>
+        <td><a href="https://github.com/crewAIInc/crewAI/pull/11796"><img src="https://img.shields.io/badge/review-11796-d4a72c?style=flat-square" alt="review 11796"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/deepset-ai/haystack"><span>deepset-ai/</span><br><strong>haystack</strong></a></td>
+        <td>fix: make set metadata values hashable for deduplication</td>
+        <td><a href="https://github.com/deepset-ai/haystack/pull/14536"><img src="https://img.shields.io/badge/review-14536-d4a72c?style=flat-square" alt="review 14536"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/getzep/graphiti"><span>getzep/</span><br><strong>graphiti</strong></a></td>
         <td>fix(edges): contradiction wins when a fact is both duplicate and contradicted</td>
         <td><a href="https://github.com/getzep/graphiti/pull/2398"><img src="https://img.shields.io/badge/review-2398-d4a72c?style=flat-square" alt="review 2398"/></a></td>
@@ -374,6 +394,26 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/google-gemini/gemini-cli/pull/31089"><img src="https://img.shields.io/badge/review-31089-d4a72c?style=flat-square" alt="review 31089"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/google-gemini/gemini-cli"><span>google-gemini/</span><br><strong>gemini-cli</strong></a></td>
+        <td>fix(cli): return -32002 for unknown ACP session/load id</td>
+        <td><a href="https://github.com/google-gemini/gemini-cli/pull/31188"><img src="https://img.shields.io/badge/review-31188-d4a72c?style=flat-square" alt="review 31188"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/google-gemini/gemini-cli"><span>google-gemini/</span><br><strong>gemini-cli</strong></a></td>
+        <td>fix(core): do not run queued batches after the active batch is cancelled</td>
+        <td><a href="https://github.com/google-gemini/gemini-cli/pull/31205"><img src="https://img.shields.io/badge/review-31205-d4a72c?style=flat-square" alt="review 31205"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(config): propagate request context into config test worker</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4138"><img src="https://img.shields.io/badge/review-4138-d4a72c?style=flat-square" alt="review 4138"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(rag): fall back to physical page when page_label is empty</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4169"><img src="https://img.shields.io/badge/review-4169-d4a72c?style=flat-square" alt="review 4169"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
         <td>fix(api): follow drive pagination cursor after an empty page</td>
         <td><a href="https://github.com/langgenius/dify/pull/49574"><img src="https://img.shields.io/badge/review-49574-d4a72c?style=flat-square" alt="review 49574"/></a></td>
@@ -382,6 +422,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
         <td>fix(web): remove stale precompressed files when rerunning precompression</td>
         <td><a href="https://github.com/langgenius/dify/pull/49625"><img src="https://img.shields.io/badge/review-49625-d4a72c?style=flat-square" alt="review 49625"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
+        <td>fix(docker): mask sensitive values in env sync report</td>
+        <td><a href="https://github.com/langgenius/dify/pull/49950"><img src="https://img.shields.io/badge/review-49950-d4a72c?style=flat-square" alt="review 49950"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
@@ -402,11 +447,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
         <td>fix(agent-cli-update): do not treat the native installer&#39;s autoUpdates pair as an opt-out</td>
         <td><a href="https://github.com/stablyai/orca/pull/93544"><img src="https://img.shields.io/badge/review-93544-d4a72c?style=flat-square" alt="review 93544"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
-        <td>fix(settings): clear default worktree host when its server is removed</td>
-        <td><a href="https://github.com/stablyai/orca/pull/95091"><img src="https://img.shields.io/badge/review-95091-d4a72c?style=flat-square" alt="review 95091"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
