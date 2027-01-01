@@ -87,8 +87,8 @@ External open-source pull requests, automatically aggregated and synced daily fr
 
 <!-- contribution-summary:start -->
 <p>
-  <img src="https://img.shields.io/badge/merged-28%20across%2010%20OSS%20repos-1D7A68?style=flat-square" alt="28 merged across 10 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-34%20PRs-b8862b?style=flat-square" alt="34 in review" />
+  <img src="https://img.shields.io/badge/merged-31%20across%2011%20OSS%20repos-1D7A68?style=flat-square" alt="31 merged across 11 OSS repos" />
+  <img src="https://img.shields.io/badge/in%20review-32%20PRs-b8862b?style=flat-square" alt="32 in review" />
 </p>
 
 <table width="100%">
@@ -113,6 +113,11 @@ External open-source pull requests, automatically aggregated and synced daily fr
     <td valign="top">fix(usage): count both spellings of an accented macOS folder as one project (<a href="https://github.com/stablyai/orca/pull/87329">#87329</a>) · fix(tasks): keep explicit closed state on draft PR searches (<a href="https://github.com/stablyai/orca/pull/87327">#87327</a>) · fix(browser): advertise tab profile switch when orcad&#39;s sidecar supports it (<a href="https://github.com/stablyai/orca/pull/86963">#86963</a>)<br><sub>All 4 merged PRs: <a href="https://github.com/stablyai/orca/pull/87329">#87329</a> · <a href="https://github.com/stablyai/orca/pull/87327">#87327</a> · <a href="https://github.com/stablyai/orca/pull/86963">#86963</a> · <a href="https://github.com/stablyai/orca/pull/85098">#85098</a></sub></td>
   </tr>
   <tr>
+    <td valign="top"><a href="https://github.com/HKUDS/DeepTutor"><strong>DeepTutor</strong></a><br><sub>HKUDS/DeepTutor</sub></td>
+    <td align="center" valign="top"><strong>3</strong></td>
+    <td valign="top">fix(rag): fall back to physical page when page_label is empty (<a href="https://github.com/HKUDS/DeepTutor/pull/4169">#4169</a>) · fix(config): propagate request context into config test worker (<a href="https://github.com/HKUDS/DeepTutor/pull/4138">#4138</a>) · fix(settings): add SiliconFlow China/Global region selector (<a href="https://github.com/HKUDS/DeepTutor/pull/4091">#4091</a>)<br><sub>All 3 merged PRs: <a href="https://github.com/HKUDS/DeepTutor/pull/4169">#4169</a> · <a href="https://github.com/HKUDS/DeepTutor/pull/4138">#4138</a> · <a href="https://github.com/HKUDS/DeepTutor/pull/4091">#4091</a></sub></td>
+  </tr>
+  <tr>
     <td valign="top"><a href="https://github.com/bytedance/deer-flow"><strong>deer-flow</strong></a><br><sub>bytedance/deer-flow</sub></td>
     <td align="center" valign="top"><strong>2</strong></td>
     <td valign="top">fix(runtime): report a cancelled child task as a run error, not an interrupt (<a href="https://github.com/bytedance/deer-flow/pull/9941">#9941</a>) · fix(pii): redact API keys written next to CJK text (<a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a>)<br><sub>All 2 merged PRs: <a href="https://github.com/bytedance/deer-flow/pull/9941">#9941</a> · <a href="https://github.com/bytedance/deer-flow/pull/9838">#9838</a></sub></td>
@@ -121,11 +126,6 @@ External open-source pull requests, automatically aggregated and synced daily fr
     <td valign="top"><a href="https://github.com/1Panel-dev/MaxKB"><strong>MaxKB</strong></a><br><sub>1Panel-dev/MaxKB</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
     <td valign="top">Skip degraded tool records for workflow tools (<a href="https://github.com/1Panel-dev/MaxKB/pull/7182">#7182</a>)</td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/HKUDS/DeepTutor"><strong>DeepTutor</strong></a><br><sub>HKUDS/DeepTutor</sub></td>
-    <td align="center" valign="top"><strong>1</strong></td>
-    <td valign="top">fix(settings): add SiliconFlow China/Global region selector (<a href="https://github.com/HKUDS/DeepTutor/pull/4091">#4091</a>)</td>
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/infiniflow/ragflow"><strong>RAGFlow</strong></a><br><sub>infiniflow/ragflow</sub></td>
@@ -146,6 +146,11 @@ External open-source pull requests, automatically aggregated and synced daily fr
     <td valign="top"><a href="https://github.com/processing/p5.js"><strong>p5.js</strong></a><br><sub>processing/p5.js</sub></td>
     <td align="center" valign="top"><strong>1</strong></td>
     <td valign="top">Parse p5.strands callback parameters and bodies from the AST (<a href="https://github.com/processing/p5.js/pull/9188">#9188</a>)</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/promptfoo/promptfoo"><strong>promptfoo</strong></a><br><sub>promptfoo/promptfoo</sub></td>
+    <td align="center" valign="top"><strong>1</strong></td>
+    <td valign="top">fix(util): accept uppercase/mixed-case ;base64 indicator in parseDataUrl (<a href="https://github.com/promptfoo/promptfoo/pull/13650">#13650</a>)</td>
   </tr>
 </table>
 <!-- contribution-summary:end -->
@@ -186,6 +191,16 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/HKUDS/DeepTutor/pull/4091"><img src="https://img.shields.io/badge/merged-4091-2ea44f?style=flat-square" alt="merged 4091"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(config): propagate request context into config test worker</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4138"><img src="https://img.shields.io/badge/merged-4138-2ea44f?style=flat-square" alt="merged 4138"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
+        <td>fix(rag): fall back to physical page when page_label is empty</td>
+        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4169"><img src="https://img.shields.io/badge/merged-4169-2ea44f?style=flat-square" alt="merged 4169"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/infiniflow/ragflow"><span>infiniflow/</span><br><strong>ragflow</strong></a></td>
         <td>向 Infinity MatchDense 透传 HNSW 搜索宽度 <code>ef</code>，避免稠密检索召回受限于 <code>topN</code>。</td>
         <td><a href="https://github.com/infiniflow/ragflow/pull/22215"><img src="https://img.shields.io/badge/merged-22215-2ea44f?style=flat-square" alt="merged 22215"/></a></td>
@@ -204,6 +219,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/processing/p5.js"><span>processing/</span><br><strong>p5.js</strong></a></td>
         <td>从 AST 解析 p5.strands 回调参数与函数体，修复单参数箭头函数（修 <a href="https://github.com/processing/p5.js/issues/9180">#9180</a>）。</td>
         <td><a href="https://github.com/processing/p5.js/pull/9188"><img src="https://img.shields.io/badge/merged-9188-2ea44f?style=flat-square" alt="merged 9188"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
+        <td>fix(util): accept uppercase/mixed-case ;base64 indicator in parseDataUrl</td>
+        <td><a href="https://github.com/promptfoo/promptfoo/pull/13650"><img src="https://img.shields.io/badge/merged-13650-2ea44f?style=flat-square" alt="merged 13650"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/stablyai/orca"><span>stablyai/</span><br><strong>orca</strong></a></td>
@@ -404,16 +424,6 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/google-gemini/gemini-cli/pull/31205"><img src="https://img.shields.io/badge/review-31205-d4a72c?style=flat-square" alt="review 31205"/></a></td>
       </tr>
   <tr>
-        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
-        <td>fix(config): propagate request context into config test worker</td>
-        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4138"><img src="https://img.shields.io/badge/review-4138-d4a72c?style=flat-square" alt="review 4138"/></a></td>
-      </tr>
-  <tr>
-        <td><a href="https://github.com/HKUDS/DeepTutor"><span>HKUDS/</span><br><strong>DeepTutor</strong></a></td>
-        <td>fix(rag): fall back to physical page when page_label is empty</td>
-        <td><a href="https://github.com/HKUDS/DeepTutor/pull/4169"><img src="https://img.shields.io/badge/review-4169-d4a72c?style=flat-square" alt="review 4169"/></a></td>
-      </tr>
-  <tr>
         <td><a href="https://github.com/langgenius/dify"><span>langgenius/</span><br><strong>dify</strong></a></td>
         <td>fix(api): follow drive pagination cursor after an empty page</td>
         <td><a href="https://github.com/langgenius/dify/pull/49574"><img src="https://img.shields.io/badge/review-49574-d4a72c?style=flat-square" alt="review 49574"/></a></td>
@@ -429,14 +439,14 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/langgenius/dify/pull/49950"><img src="https://img.shields.io/badge/review-49950-d4a72c?style=flat-square" alt="review 49950"/></a></td>
       </tr>
   <tr>
-        <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
-        <td>fix(google): inline local $ref schemas in sanitizeSchemaForGemini</td>
-        <td><a href="https://github.com/promptfoo/promptfoo/pull/13584"><img src="https://img.shields.io/badge/review-13584-d4a72c?style=flat-square" alt="review 13584"/></a></td>
+        <td><a href="https://github.com/LibreChat-AI/LibreChat"><span>LibreChat-AI/</span><br><strong>LibreChat</strong></a></td>
+        <td>🩹 fix: Report Each PII Audit Finding Once per Request</td>
+        <td><a href="https://github.com/LibreChat-AI/LibreChat/pull/22354"><img src="https://img.shields.io/badge/review-22354-d4a72c?style=flat-square" alt="review 22354"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/promptfoo/promptfoo"><span>promptfoo/</span><br><strong>promptfoo</strong></a></td>
-        <td>fix(util): accept uppercase/mixed-case ;base64 indicator in parseDataUrl</td>
-        <td><a href="https://github.com/promptfoo/promptfoo/pull/13650"><img src="https://img.shields.io/badge/review-13650-d4a72c?style=flat-square" alt="review 13650"/></a></td>
+        <td>fix(google): inline local $ref schemas in sanitizeSchemaForGemini</td>
+        <td><a href="https://github.com/promptfoo/promptfoo/pull/13584"><img src="https://img.shields.io/badge/review-13584-d4a72c?style=flat-square" alt="review 13584"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/raphaelmansuy/edgequake"><span>raphaelmansuy/</span><br><strong>edgequake</strong></a></td>
