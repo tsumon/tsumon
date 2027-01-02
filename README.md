@@ -88,7 +88,7 @@ External open-source pull requests, automatically aggregated and synced daily fr
 <!-- contribution-summary:start -->
 <p>
   <img src="https://img.shields.io/badge/merged-31%20across%2011%20OSS%20repos-1D7A68?style=flat-square" alt="31 merged across 11 OSS repos" />
-  <img src="https://img.shields.io/badge/in%20review-32%20PRs-b8862b?style=flat-square" alt="32 in review" />
+  <img src="https://img.shields.io/badge/in%20review-38%20PRs-b8862b?style=flat-square" alt="38 in review" />
 </p>
 
 <table width="100%">
@@ -469,9 +469,34 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/Tencent/WeKnora/pull/7346"><img src="https://img.shields.io/badge/review-7346-d4a72c?style=flat-square" alt="review 7346"/></a></td>
       </tr>
   <tr>
+        <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
+        <td>fix(im): persist explicit enabled=false when creating an IM channel</td>
+        <td><a href="https://github.com/Tencent/WeKnora/pull/7435"><img src="https://img.shields.io/badge/review-7435-d4a72c?style=flat-square" alt="review 7435"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/Tencent/WeKnora"><span>Tencent/</span><br><strong>WeKnora</strong></a></td>
+        <td>fix(frontend): keep cross-tenant shared agents read-only in selector and deep links</td>
+        <td><a href="https://github.com/Tencent/WeKnora/pull/7436"><img src="https://img.shields.io/badge/review-7436-d4a72c?style=flat-square" alt="review 7436"/></a></td>
+      </tr>
+  <tr>
         <td><a href="https://github.com/topoteretes/cognee"><span>topoteretes/</span><br><strong>cognee</strong></a></td>
         <td>fix(storage): reject file:// URIs with a non-local host on Unix</td>
         <td><a href="https://github.com/topoteretes/cognee/pull/7482"><img src="https://img.shields.io/badge/review-7482-d4a72c?style=flat-square" alt="review 7482"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/topoteretes/cognee"><span>topoteretes/</span><br><strong>cognee</strong></a></td>
+        <td>fix(cache): handle open-ended and empty trace session ranges</td>
+        <td><a href="https://github.com/topoteretes/cognee/pull/7509"><img src="https://img.shields.io/badge/review-7509-d4a72c?style=flat-square" alt="review 7509"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/topoteretes/cognee"><span>topoteretes/</span><br><strong>cognee</strong></a></td>
+        <td>fix(pipelines): scope background runs to each resolved dataset</td>
+        <td><a href="https://github.com/topoteretes/cognee/pull/7511"><img src="https://img.shields.io/badge/review-7511-d4a72c?style=flat-square" alt="review 7511"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/topoteretes/cognee"><span>topoteretes/</span><br><strong>cognee</strong></a></td>
+        <td>fix(relational): make get_data list filters work and validate identifiers</td>
+        <td><a href="https://github.com/topoteretes/cognee/pull/7512"><img src="https://img.shields.io/badge/review-7512-d4a72c?style=flat-square" alt="review 7512"/></a></td>
       </tr>
   <tr>
         <td><a href="https://github.com/VectifyAI/PageIndex"><span>VectifyAI/</span><br><strong>PageIndex</strong></a></td>
@@ -487,6 +512,11 @@ External PRs, grouped by outcome and repository. Statuses are synced from GitHub
         <td><a href="https://github.com/vibrantlabsai/ragas"><span>vibrantlabsai/</span><br><strong>ragas</strong></a></td>
         <td>fix(cost): return zero totals from CostCallbackHandler before any LLM call</td>
         <td><a href="https://github.com/vibrantlabsai/ragas/pull/3384"><img src="https://img.shields.io/badge/review-3384-d4a72c?style=flat-square" alt="review 3384"/></a></td>
+      </tr>
+  <tr>
+        <td><a href="https://github.com/vibrantlabsai/ragas"><span>vibrantlabsai/</span><br><strong>ragas</strong></a></td>
+        <td>fix(llms): honor bypass_temperature in synchronous generate_text wrappers</td>
+        <td><a href="https://github.com/vibrantlabsai/ragas/pull/3431"><img src="https://img.shields.io/badge/review-3431-d4a72c?style=flat-square" alt="review 3431"/></a></td>
       </tr>
   <!-- contribution-log:rows:end -->
 </table>
